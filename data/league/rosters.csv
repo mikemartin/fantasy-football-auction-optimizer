@@ -9,7 +9,7 @@ jezz281,13337,Emmett Johnson,RB,KC,,starter
 jezz281,13414,Kaelon Black,RB,SF,,bench
 jezz281,3163,Jared Goff,QB,DET,,starter
 jezz281,5859,A.J. Brown,WR,NE,IR,IR
-jezz281,5872,Deebo Samuel Sr.,WR,SF,,bench
+jezz281,5872,Deebo Samuel Sr.,WR,SF,Questionable,bench
 jezz281,7611,Rhamondre Stevenson,RB,NE,,starter
 jezz281,8130,Trey McBride,TE,ARI,,starter
 jezz281,8137,George Pickens,WR,DAL,,starter
@@ -39,7 +39,7 @@ themikemartin,11559,Michael Penix Jr.,QB,ATL,,bench
 themikemartin,1373,Geno Smith,QB,NYJ,,starter
 themikemartin,1466,Travis Kelce,TE,KC,,starter
 themikemartin,2449,Stefon Diggs,WR,WAS,,bench
-themikemartin,4017,Deshaun Watson,QB,CLE,,starter
+themikemartin,4017,Deshaun Watson,QB,CLE,Questionable,starter
 themikemartin,4034,Christian McCaffrey,RB,SF,,starter
 themikemartin,5967,Tony Pollard,RB,TEN,,bench
 themikemartin,6130,Devin Singletary,RB,NYG,,bench
@@ -52,13 +52,13 @@ themikemartin,9488,Jaxon Smith-Njigba,WR,SEA,,starter
 themikemartin,9756,Jordan Addison,WR,MIN,Out,IR
 themikemartin,CHI,CHI D/ST,DEF,CHI,,bench
 themikemartin,CIN,CIN D/ST,DEF,CIN,,starter
-theNastyJK,11604,Brock Bowers,TE,LV,Questionable,IR
+theNastyJK,11604,Brock Bowers,TE,LV,Out,IR
 theNastyJK,11620,Rome Odunze,WR,CHI,,bench
 theNastyJK,11632,Malik Nabers,WR,NYG,,starter
 theNastyJK,12512,Quinshon Judkins,RB,CLE,,starter
 theNastyJK,12519,Luther Burden III,WR,CHI,,starter
 theNastyJK,12533,Jacory Croskey-Merritt,RB,WAS,,bench
-theNastyJK,12545,Tyler Shough,QB,NO,,starter
+theNastyJK,12545,Tyler Shough,QB,NO,Questionable,starter
 theNastyJK,13269,Fernando Mendoza,QB,LV,,starter
 theNastyJK,13286,Jadarian Price,RB,SEA,,bench
 theNastyJK,4943,Sam Darnold,QB,SEA,,bench
@@ -67,18 +67,18 @@ theNastyJK,8146,Garrett Wilson,WR,NYJ,,starter
 theNastyJK,8161,Malik Willis,QB,MIA,IR,IR
 theNastyJK,9221,Jahmyr Gibbs,RB,DET,,starter
 theNastyJK,9482,Michael Mayer,TE,LV,,starter
-theNastyJK,9753,Zach Charbonnet,RB,SEA,,bench
+theNastyJK,9753,Zach Charbonnet,RB,SEA,Questionable,bench
 theNastyJK,KC,KC D/ST,DEF,KC,,bench
 theNastyJK,LAR,LAR D/ST,DEF,LAR,,starter
 JLstorm1,11576,Braelon Allen,RB,NYJ,,bench
 JLstorm1,11786,Cam Little,K,JAX,,starter
-JLstorm1,12495,Ollie Gordon II,RB,MIA,,bench
+JLstorm1,12495,Ollie Gordon II,RB,MIA,Questionable,bench
 JLstorm1,12526,Tetairoa McMillan,WR,CAR,,starter
 JLstorm1,13296,Caleb Douglas,WR,MIA,,bench
 JLstorm1,13345,Jonah Coleman,RB,DEN,,starter
-JLstorm1,3257,Jacoby Brissett,QB,BAL,,bench
+JLstorm1,3257,Jacoby Brissett,QB,BAL,,starter
 JLstorm1,4881,Lamar Jackson,QB,BAL,IR,IR
-JLstorm1,6797,Justin Herbert,QB,LAC,Out,starter
+JLstorm1,6797,Justin Herbert,QB,LAC,Out,bench
 JLstorm1,7526,Jaylen Waddle,WR,DEN,,starter
 JLstorm1,7564,Ja'Marr Chase,WR,CIN,,starter
 JLstorm1,8142,Alec Pierce,WR,IND,IR,IR
@@ -96,7 +96,7 @@ Rowdy17,13298,KC Concepcion Jr.,WR,CLE,,bench
 Rowdy17,3451,Ka'imi Fairbairn,K,HOU,,starter
 Rowdy17,4137,James Conner,RB,ARI,IR,IR
 Rowdy17,4866,Saquon Barkley,RB,PHI,Questionable,bench
-Rowdy17,6801,Tee Higgins,WR,CIN,Questionable,starter
+Rowdy17,6801,Tee Higgins,WR,CIN,Out,starter
 Rowdy17,7523,Trevor Lawrence,QB,JAX,,starter
 Rowdy17,7569,Nico Collins,WR,HOU,,starter
 Rowdy17,7588,Javonte Williams,RB,DAL,,starter
@@ -106,7 +106,7 @@ Rowdy17,9500,Josh Downs,WR,KC,,bench
 Rowdy17,9758,C.J. Stroud,QB,HOU,,bench
 Rowdy17,HOU,HOU D/ST,DEF,HOU,,starter
 dm98,11566,Jayden Daniels,QB,WAS,,starter
-dm98,12481,Cam Skattebo,RB,NYG,,starter
+dm98,12481,Cam Skattebo,RB,NYG,Questionable,starter
 dm98,12501,Matthew Golden,WR,GB,,starter
 dm98,12506,Harold Fannin Jr.,TE,CLE,,bench
 dm98,12514,Emeka Egbuka,WR,TB,,bench
@@ -124,19 +124,19 @@ dm98,DEN,DEN D/ST,DEF,DEN,,starter
 dm98,GB,GB D/ST,DEF,GB,,bench
 LeJohnBrains,11199,Emari Demercado,RB,HOU,,bench
 LeJohnBrains,11533,Brandon Aubrey,K,DAL,,starter
-LeJohnBrains,11610,Malik Washington,WR,MIA,,bench
+LeJohnBrains,11610,Malik Washington,WR,MIA,Out,bench
 LeJohnBrains,11625,Adonai Mitchell,WR,NYJ,,starter
 LeJohnBrains,12474,Woody Marks,RB,HOU,,bench
 LeJohnBrains,12489,RJ Harvey,RB,DEN,IR,IR
 LeJohnBrains,12517,Colston Loveland,TE,CHI,Out,starter
 LeJohnBrains,12529,TreVeyon Henderson,RB,NE,IR,IR
-LeJohnBrains,13346,Denzel Boston,WR,CLE,Questionable,bench
-LeJohnBrains,2216,Mike Evans,WR,SF,Questionable,bench
+LeJohnBrains,13346,Denzel Boston,WR,CLE,Out,bench
+LeJohnBrains,2216,Mike Evans,WR,SF,,bench
 LeJohnBrains,4147,Samaje Perine,RB,CIN,,starter
 LeJohnBrains,4892,Baker Mayfield,QB,TB,,starter
 LeJohnBrains,4983,DJ Moore,WR,BUF,,starter
 LeJohnBrains,5854,Drew Lock,QB,SEA,,bench
-LeJohnBrains,6770,Joe Burrow,QB,CIN,,starter
+LeJohnBrains,6770,Joe Burrow,QB,CIN,Questionable,starter
 LeJohnBrains,7525,DeVonta Smith,WR,PHI,Questionable,starter
 LeJohnBrains,9509,Bijan Robinson,RB,ATL,,starter
 LeJohnBrains,BUF,BUF D/ST,DEF,BUF,,starter
