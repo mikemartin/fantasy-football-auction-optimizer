@@ -1264,7 +1264,7 @@ CAR,CAR D/ST,DEF,CAR,pts_std,5.71
 CAR,CAR D/ST,DEF,CAR,sack,2.16
 CAR,CAR D/ST,DEF,CAR,st_td,0.06
 CAR,CAR D/ST,DEF,CAR,tkl_loss,3.71
-CAR,CAR D/ST,DEF,CAR,yds_allow,340.25
+CAR,CAR D/ST,DEF,CAR,yds_allow,340.15
 CAR,CAR D/ST,DEF,CAR,yds_allow_300_349,1
 12961,Ryan Fitzgerald,K,CAR,adp_dd_ppr,999
 12961,Ryan Fitzgerald,K,CAR,fga,1.94
@@ -1305,7 +1305,7 @@ TB,TB D/ST,DEF,TB,pts_ppr,7.82
 TB,TB D/ST,DEF,TB,pts_std,7.82
 TB,TB D/ST,DEF,TB,sack,2.69
 TB,TB D/ST,DEF,TB,tkl_loss,4.79
-TB,TB D/ST,DEF,TB,yds_allow,325.16
+TB,TB D/ST,DEF,TB,yds_allow,324.69
 TB,TB D/ST,DEF,TB,yds_allow_300_349,1
 6650,Chase McLaughlin,K,TB,adp_dd_ppr,999
 6650,Chase McLaughlin,K,TB,fga,2.42
