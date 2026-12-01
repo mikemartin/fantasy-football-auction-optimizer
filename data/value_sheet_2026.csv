@@ -292,6 +292,7 @@ Charlie Kolar,LAC,TE,14.5,1,1,NA,0
 Drew Sample,CIN,TE,14.4,1,1,NA,0
 Tai Felton,MIN,WR,14.2,1,1,NA,0
 Zavion Thomas,CHI,WR,14.1,1,1,NA,0
+Teagan Quitoriano,ARI,TE,14,1,1,NA,0
 DJ Uiagalelei,LAC,QB,13.7,1,1,NA,0
 Phil Mafah,NYG,RB,13.7,1,1,NA,0
 Nicholas Singleton,TEN,RB,13.7,1,1,NA,0
@@ -328,7 +329,6 @@ Salvon Ahmed,CHI,RB,10,1,1,NA,0
 LeQuint Allen Jr.,JAC,RB,10,1,1,NA,0
 Will Kacmarek,MIA,TE,10,1,1,NA,0
 Jaleel McLaughlin,LAC,RB,9.5,1,1,NA,0
-Teagan Quitoriano,ARI,TE,9.3,1,1,NA,0
 Ray Davis,BUF,RB,9.2,1,1,NA,0
 Jam Miller,ATL,RB,9.2,1,1,NA,0
 Bryce Lance,NO,WR,9,1,1,NA,0
@@ -385,7 +385,6 @@ Hayden Rucci,LAC,TE,5.2,1,1,NA,0
 Joe Flacco,CIN,QB,5.1,1,1,NA,0
 Michael Carter,TEN,RB,5,1,1,NA,0
 Velus Jones Jr.,SEA,RB,5,1,1,NA,0
-Lan Larison,NE,RB,5,1,1,NA,0
 Davis Allen,LAR,TE,5,1,1,NA,0
 Ryan Miller,MIA,WR,5,1,1,NA,0
 David Martin-Robinson,TEN,TE,4.8,1,1,NA,0
@@ -396,6 +395,7 @@ Demond Claiborne,MIN,RB,4.6,1,1,NA,0
 Jalen Royals,KCC,WR,4.6,1,1,NA,0
 Max Klare,LAR,TE,4.5,1,1,NA,0
 Alec Ingold,LAC,RB,4.4,1,1,NA,0
+Emari Demercado,HOU,RB,4.4,1,1,NA,0
 Ke'Shawn Williams,CIN,WR,4.4,1,1,NA,0
 Quinn Ewers,JAC,QB,4.2,1,1,NA,0
 Adam Prentice,DEN,RB,4.2,1,1,NA,0
@@ -463,11 +463,11 @@ Will Howard,PIT,QB,2.1,1,1,NA,0
 Bo Melton,GB,WR,2.1,1,1,NA,0
 Xavier Smith,LAR,WR,2.1,1,1,NA,0
 Jalon Daniels,TB,QB,2,1,1,NA,0
+Lan Larison,NE,RB,2,1,1,NA,0
 Dareke Young,LV,WR,2,1,1,NA,0
 Jackson Meeks,DET,WR,2,1,1,NA,0
 Justin Fields,KC,QB,1.9,1,1,NA,0
 Cade Klubnik,NYJ,QB,1.9,1,1,NA,0
-Emari Demercado,HOU,RB,1.8,1,1,NA,0
 Marcus Mariota,WAS,QB,1.7,1,1,NA,0
 Mitch Trubisky,TEN,QB,1.7,1,1,NA,0
 Joshua Dobbs,DET,QB,1.6,1,1,NA,0
@@ -560,7 +560,6 @@ Tanner Hudson,CIN,TE,0,1,1,NA,0
 Cole Kmet,CHI,TE,0,1,1,NA,0
 Feleipe Franks,CAR,TE,0,1,1,NA,0
 Brevin Jordan,HOU,TE,0,1,1,NA,0
-Connor Heyward,LV,TE,0,1,1,NA,0
 Nick Muse,ATL,TE,0,1,1,NA,0
 Jake Tonges,SF,TE,0,1,1,NA,0
 Luke Musgrave,GB,TE,0,1,1,NA,0
