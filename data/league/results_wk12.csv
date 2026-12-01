@@ -16,7 +16,7 @@ week,matchup_id,manager,player,pos,points,started
 12,1,jezz281,Brock Purdy,QB,0,FALSE
 12,1,jezz281,Chase Brown,RB,3,TRUE
 12,1,jezz281,NYG D/ST,DEF,12,TRUE
-12,1,jezz281,TB D/ST,DEF,0,FALSE
+12,1,jezz281,TB D/ST,DEF,5,FALSE
 12,3,DrBongstrong,Bhayshul Tuten,RB,0,FALSE
 12,3,DrBongstrong,Derrick Henry,RB,10.85,TRUE
 12,3,DrBongstrong,Alvin Kamara,RB,2.3,FALSE
@@ -73,7 +73,7 @@ week,matchup_id,manager,player,pos,points,started
 12,2,JLstorm1,Braelon Allen,RB,8.15,FALSE
 12,2,JLstorm1,Cam Little,K,16.3,TRUE
 12,2,JLstorm1,Ollie Gordon II,RB,15.55,FALSE
-12,2,JLstorm1,Tetairoa McMillan,WR,0,TRUE
+12,2,JLstorm1,Tetairoa McMillan,WR,12.7,TRUE
 12,2,JLstorm1,Caleb Douglas,WR,6.9,FALSE
 12,2,JLstorm1,Jonah Coleman,RB,9.7,TRUE
 12,2,JLstorm1,Jacoby Brissett,QB,16.94,TRUE
@@ -85,18 +85,18 @@ week,matchup_id,manager,player,pos,points,started
 12,2,JLstorm1,Breece Hall,RB,3.05,TRUE
 12,2,JLstorm1,Chig Okonkwo,TE,3.8,TRUE
 12,2,JLstorm1,Jordan Mason,RB,14.75,FALSE
-12,2,JLstorm1,Bryce Young,QB,0,TRUE
+12,2,JLstorm1,Bryce Young,QB,22.16,TRUE
 12,2,JLstorm1,Tucker Kraft,TE,0.4,FALSE
 12,2,JLstorm1,MIN D/ST,DEF,21.5,TRUE
 12,1,Rowdy17,Sam LaPorta,TE,12.4,TRUE
 12,1,Rowdy17,Caleb Williams,QB,28.05,TRUE
-12,1,Rowdy17,Bucky Irving,RB,0,TRUE
+12,1,Rowdy17,Bucky Irving,RB,32.45,TRUE
 12,1,Rowdy17,Blake Corum,RB,32.5,FALSE
-12,1,Rowdy17,KC Concepcion Jr.,WR,8.3,FALSE
+12,1,Rowdy17,KC Concepcion Jr.,WR,8.3,TRUE
 12,1,Rowdy17,Ka'imi Fairbairn,K,19.1,TRUE
 12,1,Rowdy17,James Conner,RB,0,FALSE
 12,1,Rowdy17,Saquon Barkley,RB,0.7,FALSE
-12,1,Rowdy17,Tee Higgins,WR,0,TRUE
+12,1,Rowdy17,Tee Higgins,WR,0,FALSE
 12,1,Rowdy17,Trevor Lawrence,QB,16.42,TRUE
 12,1,Rowdy17,Nico Collins,WR,14.2,TRUE
 12,1,Rowdy17,Javonte Williams,RB,32.8,TRUE
@@ -109,13 +109,13 @@ week,matchup_id,manager,player,pos,points,started
 12,2,dm98,Cam Skattebo,RB,7.8,TRUE
 12,2,dm98,Matthew Golden,WR,4.9,TRUE
 12,2,dm98,Harold Fannin Jr.,TE,7.9,FALSE
-12,2,dm98,Emeka Egbuka,WR,0,FALSE
+12,2,dm98,Emeka Egbuka,WR,17.4,FALSE
 12,2,dm98,Carnell Tate,WR,19.1,TRUE
 12,2,dm98,Jeremiyah Love,RB,0,FALSE
 12,2,dm98,Mike Washington Jr.,RB,2.65,FALSE
 12,2,dm98,Dak Prescott,QB,27.54,TRUE
 12,2,dm98,George Kittle,TE,12.5,TRUE
-12,2,dm98,Chase McLaughlin,K,0,TRUE
+12,2,dm98,Chase McLaughlin,K,2,TRUE
 12,2,dm98,CeeDee Lamb,WR,19.4,TRUE
 12,2,dm98,Tyler Allgeier,RB,20.85,FALSE
 12,2,dm98,James Cook III,RB,25.25,TRUE
@@ -133,7 +133,7 @@ week,matchup_id,manager,player,pos,points,started
 12,5,LeJohnBrains,Denzel Boston,WR,0,FALSE
 12,5,LeJohnBrains,Mike Evans,WR,4.9,FALSE
 12,5,LeJohnBrains,Samaje Perine,RB,9.4,TRUE
-12,5,LeJohnBrains,Baker Mayfield,QB,0,TRUE
+12,5,LeJohnBrains,Baker Mayfield,QB,16.67,TRUE
 12,5,LeJohnBrains,DJ Moore,WR,1.5,TRUE
 12,5,LeJohnBrains,Drew Lock,QB,0,FALSE
 12,5,LeJohnBrains,Joe Burrow,QB,21.64,TRUE
@@ -145,13 +145,13 @@ week,matchup_id,manager,player,pos,points,started
 12,4,Wenzo3030,Tyler Warren,TE,10.3,TRUE
 12,4,Wenzo3030,Cam Ward,QB,28.42,TRUE
 12,4,Wenzo3030,Davante Adams,WR,0,FALSE
-12,4,Wenzo3030,Chris Godwin Jr.,WR,0,TRUE
+12,4,Wenzo3030,Chris Godwin Jr.,WR,5.9,FALSE
 12,4,Wenzo3030,Josh Allen,QB,6.54,TRUE
 12,4,Wenzo3030,Mark Andrews,TE,3,FALSE
 12,4,Wenzo3030,DK Metcalf,WR,9.6,FALSE
 12,4,Wenzo3030,Matt Gay,K,14.5,TRUE
-12,4,Wenzo3030,Kenny Gainwell,RB,0,FALSE
-12,4,Wenzo3030,Chuba Hubbard,RB,0,TRUE
+12,4,Wenzo3030,Kenny Gainwell,RB,3.3,TRUE
+12,4,Wenzo3030,Chuba Hubbard,RB,46.25,TRUE
 12,4,Wenzo3030,Drake London,WR,14.8,TRUE
 12,4,Wenzo3030,Kyren Williams,RB,14.25,TRUE
 12,4,Wenzo3030,Kenneth Walker III,RB,0,FALSE
@@ -160,7 +160,7 @@ week,matchup_id,manager,player,pos,points,started
 12,3,Elasticschnit,Dalton Kincaid,TE,2.3,TRUE
 12,3,Elasticschnit,Bo Nix,QB,-2.79,FALSE
 12,3,Elasticschnit,Ladd McConkey,WR,5.8,TRUE
-12,3,Elasticschnit,Jalen Coker,WR,0,TRUE
+12,3,Elasticschnit,Jalen Coker,WR,26.2,TRUE
 12,3,Elasticschnit,Kirk Cousins,QB,10.99,TRUE
 12,3,Elasticschnit,Ashton Jeanty,RB,15.05,TRUE
 12,3,Elasticschnit,Jordyn Tyson,WR,5.8,TRUE

@@ -213,6 +213,13 @@ week,when_utc,type,status,manager,added,dropped,faab
 11,2026-11-18T07:05:47Z,waiver,failed,DrBongstrong,Justice Hill,,5
 11,2026-11-18T07:05:47Z,waiver,complete,DrBongstrong,Travis Etienne Jr.,Kyler Murray,5
 11,2026-11-17T09:47:12Z,free_agent,complete,JLstorm1,Jacoby Brissett,Kaleb Johnson,NA
+12,2026-12-01T08:05:43Z,waiver,complete,LeJohnBrains,AJ Barner,Emari Demercado,0
+12,2026-12-01T08:05:43Z,waiver,complete,LeJohnBrains,T.J. Hockenson,Malik Washington,0
+12,2026-12-01T07:39:00Z,free_agent,complete,LeJohnBrains,,RJ Harvey,NA
+12,2026-12-01T08:05:43Z,waiver,failed,dm98,Joe Milton,,3
+12,2026-12-01T08:05:43Z,waiver,complete,Wenzo3030,Xavier Gipson,Kenny Gainwell,6
+12,2026-12-01T08:05:43Z,waiver,complete,themikemartin,Joe Milton,Deshaun Watson,11
+12,2026-12-01T08:05:43Z,waiver,failed,jezz281,Joe Milton,,8
 12,2026-11-29T03:02:58Z,free_agent,complete,dm98,Chase McLaughlin,Spencer Shrader,NA
 12,2026-11-28T09:57:36Z,free_agent,complete,jezz281,TB D/ST,Seth McGowan,NA
 12,2026-11-25T05:32:03Z,free_agent,complete,jezz281,NYG D/ST,JAX D/ST,NA
@@ -222,3 +229,5 @@ week,when_utc,type,status,manager,added,dropped,faab
 12,2026-11-24T08:25:08Z,free_agent,complete,themikemartin,CIN D/ST,BAL D/ST,NA
 12,2026-11-24T08:15:46Z,free_agent,complete,jezz281,Konata Mumpfield,Rachaad White,NA
 12,2026-11-24T08:15:25Z,free_agent,complete,jezz281,Chris Rodriguez Jr.,,NA
+13,2026-12-01T08:40:20Z,free_agent,complete,jezz281,Sam Roush,NYG D/ST,NA
+13,2026-12-01T08:26:11Z,free_agent,complete,dm98,Shedeur Sanders,GB D/ST,NA
