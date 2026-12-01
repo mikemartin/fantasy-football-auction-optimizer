@@ -10,6 +10,7 @@ player_id,player,pos,nfl_team,status
 11629,Devontez Walker,WR,BAL,
 13295,Behren Morton,QB,NE,
 12493,Oronde Gadsden,TE,LAC,
+12699,LaJohntay Wester,WR,NYG,
 11304,E.J. Jenkins,TE,ATL,
 19,Joe Flacco,QB,CIN,
 4054,Mo Alie-Cox,TE,IND,IR
@@ -33,7 +34,6 @@ NE,NE D/ST,DEF,NE,
 8194,Jashaun Corbin,RB,DAL,
 13418,Robert Henry Jr.,RB,WAS,Out
 12542,Efton Chism III,WR,NE,
-7049,Jauan Jennings,WR,MIN,
 8136,Rachaad White,RB,WAS,
 11610,Malik Washington,WR,MIA,Out
 10228,Charlie Jones,WR,NYG,
@@ -299,7 +299,6 @@ CLE,CLE D/ST,DEF,CLE,
 8227,Teagan Quitoriano,TE,ARI,
 8220,Sincere McCormick,RB,SF,
 8676,Rashid Shaheed,WR,SEA,
-13285,Malachi Fields,WR,NYG,
 6271,Olamide Zaccheaus,WR,ATL,
 13392,Jeff Caldwell,WR,KC,IR
 6866,KJ Hill,WR,LAC,
@@ -324,7 +323,6 @@ CAR,CAR D/ST,DEF,CAR,
 11655,Tyrone Tracy Jr.,RB,NYG,IR
 12775,Max Brosmer,QB,MIN,Out
 12901,Patrick Herbert,TE,LAC,
-6268,Matthew Wright,K,TEN,Out
 JAX,JAX D/ST,DEF,JAX,
 9226,De'Von Achane,RB,MIA,IR
 9494,Marvin Mims Jr.,WR,DEN,
@@ -714,7 +712,6 @@ TEN,TEN D/ST,DEF,TEN,
 5638,Shaq Roland,WR,CHI,
 6427,Ashton Dulin,WR,IND,
 6806,J.K. Dobbins,RB,DEN,Sus
-6828,AJ Dillon,RB,CAR,
 11820,Devin Culp,TE,MIN,
 13743,Joseph Manjack IV,WR,NYJ,
 11599,Cade Stover,TE,HOU,

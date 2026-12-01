@@ -91,12 +91,13 @@ week,matchup_id,manager,player,pos,points,started
 13,1,Rowdy17,Sam LaPorta,TE,0,TRUE
 13,1,Rowdy17,Caleb Williams,QB,0,TRUE
 13,1,Rowdy17,Bucky Irving,RB,0,TRUE
-13,1,Rowdy17,Blake Corum,RB,0,FALSE
+13,1,Rowdy17,Blake Corum,RB,0,TRUE
+13,1,Rowdy17,Malachi Fields,WR,0,FALSE
 13,1,Rowdy17,KC Concepcion Jr.,WR,0,FALSE
 13,1,Rowdy17,Ka'imi Fairbairn,K,0,TRUE
 13,1,Rowdy17,James Conner,RB,0,FALSE
 13,1,Rowdy17,Saquon Barkley,RB,0,FALSE
-13,1,Rowdy17,Tee Higgins,WR,0,TRUE
+13,1,Rowdy17,Tee Higgins,WR,0,FALSE
 13,1,Rowdy17,Trevor Lawrence,QB,0,TRUE
 13,1,Rowdy17,Nico Collins,WR,0,TRUE
 13,1,Rowdy17,Javonte Williams,RB,0,TRUE
