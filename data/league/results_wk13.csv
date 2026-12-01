@@ -35,11 +35,11 @@ week,matchup_id,manager,player,pos,points,started
 13,4,DrBongstrong,DET D/ST,DEF,0,FALSE
 13,4,DrBongstrong,PIT D/ST,DEF,0,TRUE
 13,5,themikemartin,Jake Bates,K,0,TRUE
-13,5,themikemartin,Joe Milton,QB,0,FALSE
-13,5,themikemartin,Michael Penix Jr.,QB,0,TRUE
+13,5,themikemartin,Joe Milton,QB,0,TRUE
+13,5,themikemartin,Michael Penix Jr.,QB,0,FALSE
 13,5,themikemartin,Geno Smith,QB,0,FALSE
 13,5,themikemartin,Travis Kelce,TE,0,TRUE
-13,5,themikemartin,Stefon Diggs,WR,0,FALSE
+13,5,themikemartin,Stefon Diggs,WR,0,TRUE
 13,5,themikemartin,Christian McCaffrey,RB,0,TRUE
 13,5,themikemartin,Tony Pollard,RB,0,TRUE
 13,5,themikemartin,Devin Singletary,RB,0,FALSE
@@ -47,7 +47,7 @@ week,matchup_id,manager,player,pos,points,started
 13,5,themikemartin,Jordan Love,QB,0,TRUE
 13,5,themikemartin,Jonathan Taylor,RB,0,FALSE
 13,5,themikemartin,Romeo Doubs,WR,0,FALSE
-13,5,themikemartin,Jameson Williams,WR,0,TRUE
+13,5,themikemartin,Jameson Williams,WR,0,FALSE
 13,5,themikemartin,Jaxon Smith-Njigba,WR,0,TRUE
 13,5,themikemartin,Jordan Addison,WR,0,FALSE
 13,5,themikemartin,CHI D/ST,DEF,0,FALSE

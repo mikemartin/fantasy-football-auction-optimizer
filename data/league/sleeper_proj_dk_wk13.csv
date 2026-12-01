@@ -142,7 +142,7 @@ CIN,CIN D/ST,DEF,CIN,pts_ppr,8.38
 CIN,CIN D/ST,DEF,CIN,pts_std,8.38
 CIN,CIN D/ST,DEF,CIN,sack,3.03
 CIN,CIN D/ST,DEF,CIN,tkl_loss,5.59
-CIN,CIN D/ST,DEF,CIN,yds_allow,329.46
+CIN,CIN D/ST,DEF,CIN,yds_allow,329.69
 CIN,CIN D/ST,DEF,CIN,yds_allow_300_349,1
 SF,SF D/ST,DEF,SF,adp_dd_ppr,999
 SF,SF D/ST,DEF,SF,blk_kick,0.07
@@ -164,7 +164,7 @@ SF,SF D/ST,DEF,SF,pts_ppr,8.32
 SF,SF D/ST,DEF,SF,pts_std,8.32
 SF,SF D/ST,DEF,SF,sack,2.76
 SF,SF D/ST,DEF,SF,tkl_loss,4.9
-SF,SF D/ST,DEF,SF,yds_allow,321.41
+SF,SF D/ST,DEF,SF,yds_allow,321.49
 SF,SF D/ST,DEF,SF,yds_allow_300_349,1
 10937,Jake Moody,K,ATL,adp_dd_ppr,999
 10937,Jake Moody,K,ATL,fga,2.17
@@ -419,7 +419,7 @@ CLE,CLE D/ST,DEF,CLE,pts_ppr,5.34
 CLE,CLE D/ST,DEF,CLE,pts_std,5.34
 CLE,CLE D/ST,DEF,CLE,sack,1.94
 CLE,CLE D/ST,DEF,CLE,tkl_loss,4.42
-CLE,CLE D/ST,DEF,CLE,yds_allow,371.32
+CLE,CLE D/ST,DEF,CLE,yds_allow,371.74
 CLE,CLE D/ST,DEF,CLE,yds_allow_350_399,1
 LAC,LAC D/ST,DEF,LAC,adp_dd_ppr,999
 LAC,LAC D/ST,DEF,LAC,blk_kick,0.04
@@ -441,7 +441,7 @@ LAC,LAC D/ST,DEF,LAC,pts_ppr,4.47
 LAC,LAC D/ST,DEF,LAC,pts_std,4.47
 LAC,LAC D/ST,DEF,LAC,sack,1.88
 LAC,LAC D/ST,DEF,LAC,tkl_loss,3.49
-LAC,LAC D/ST,DEF,LAC,yds_allow,354.24
+LAC,LAC D/ST,DEF,LAC,yds_allow,354.3
 LAC,LAC D/ST,DEF,LAC,yds_allow_350_399,1
 MIN,MIN D/ST,DEF,MIN,adp_dd_ppr,999
 MIN,MIN D/ST,DEF,MIN,blk_kick,0.06
@@ -488,7 +488,7 @@ PIT,PIT D/ST,DEF,PIT,pts_ppr,6.28
 PIT,PIT D/ST,DEF,PIT,pts_std,6.28
 PIT,PIT D/ST,DEF,PIT,sack,2.35
 PIT,PIT D/ST,DEF,PIT,tkl_loss,4.32
-PIT,PIT D/ST,DEF,PIT,yds_allow,340.94
+PIT,PIT D/ST,DEF,PIT,yds_allow,339.56
 PIT,PIT D/ST,DEF,PIT,yds_allow_300_349,1
 11539,Jake Bates,K,DET,adp_dd_ppr,999
 11539,Jake Bates,K,DET,fga,2.31
@@ -567,7 +567,7 @@ BUF,BUF D/ST,DEF,BUF,pts_ppr,8.72
 BUF,BUF D/ST,DEF,BUF,pts_std,8.72
 BUF,BUF D/ST,DEF,BUF,sack,2.86
 BUF,BUF D/ST,DEF,BUF,tkl_loss,5.36
-BUF,BUF D/ST,DEF,BUF,yds_allow,292.65
+BUF,BUF D/ST,DEF,BUF,yds_allow,292.52
 BUF,BUF D/ST,DEF,BUF,yds_allow_200_299,1
 CAR,CAR D/ST,DEF,CAR,adp_dd_ppr,999
 CAR,CAR D/ST,DEF,CAR,blk_kick,0.05
@@ -639,7 +639,7 @@ HOU,HOU D/ST,DEF,HOU,sack,2.1
 HOU,HOU D/ST,DEF,HOU,safe,0.04
 HOU,HOU D/ST,DEF,HOU,st_td,0.04
 HOU,HOU D/ST,DEF,HOU,tkl_loss,3.94
-HOU,HOU D/ST,DEF,HOU,yds_allow,326.09
+HOU,HOU D/ST,DEF,HOU,yds_allow,325.39
 HOU,HOU D/ST,DEF,HOU,yds_allow_300_349,1
 MIA,MIA D/ST,DEF,MIA,adp_dd_ppr,999
 MIA,MIA D/ST,DEF,MIA,blk_kick,0.05
@@ -660,7 +660,7 @@ MIA,MIA D/ST,DEF,MIA,pts_ppr,3.75
 MIA,MIA D/ST,DEF,MIA,pts_std,3.75
 MIA,MIA D/ST,DEF,MIA,sack,1.65
 MIA,MIA D/ST,DEF,MIA,tkl_loss,3.16
-MIA,MIA D/ST,DEF,MIA,yds_allow,343.65
+MIA,MIA D/ST,DEF,MIA,yds_allow,343.69
 MIA,MIA D/ST,DEF,MIA,yds_allow_300_349,1
 WAS,WAS D/ST,DEF,WAS,adp_dd_ppr,999
 WAS,WAS D/ST,DEF,WAS,blk_kick,0.08
@@ -681,7 +681,7 @@ WAS,WAS D/ST,DEF,WAS,pts_ppr,6.83
 WAS,WAS D/ST,DEF,WAS,pts_std,6.83
 WAS,WAS D/ST,DEF,WAS,sack,2.96
 WAS,WAS D/ST,DEF,WAS,tkl_loss,5.31
-WAS,WAS D/ST,DEF,WAS,yds_allow,301.36
+WAS,WAS D/ST,DEF,WAS,yds_allow,301.51
 WAS,WAS D/ST,DEF,WAS,yds_allow_300_349,1
 11261,Andre Szmyt,K,CLE,adp_dd_ppr,999
 11261,Andre Szmyt,K,CLE,fga,1.82
@@ -846,7 +846,7 @@ JAX,JAX D/ST,DEF,JAX,pts_ppr,5.81
 JAX,JAX D/ST,DEF,JAX,pts_std,5.81
 JAX,JAX D/ST,DEF,JAX,sack,2.05
 JAX,JAX D/ST,DEF,JAX,tkl_loss,4
-JAX,JAX D/ST,DEF,JAX,yds_allow,377.84
+JAX,JAX D/ST,DEF,JAX,yds_allow,378.09
 JAX,JAX D/ST,DEF,JAX,yds_allow_350_399,1
 TB,TB D/ST,DEF,TB,adp_dd_ppr,999
 TB,TB D/ST,DEF,TB,blk_kick,0.07
@@ -868,7 +868,7 @@ TB,TB D/ST,DEF,TB,pts_ppr,8.78
 TB,TB D/ST,DEF,TB,pts_std,8.78
 TB,TB D/ST,DEF,TB,sack,3.07
 TB,TB D/ST,DEF,TB,tkl_loss,5.46
-TB,TB D/ST,DEF,TB,yds_allow,308.44
+TB,TB D/ST,DEF,TB,yds_allow,308.47
 TB,TB D/ST,DEF,TB,yds_allow_300_349,1
 13833,Dominic Zvada,K,NYG,adp_dd_ppr,999
 13833,Dominic Zvada,K,NYG,fga,2.1
@@ -966,7 +966,7 @@ CHI,CHI D/ST,DEF,CHI,pts_ppr,6.25
 CHI,CHI D/ST,DEF,CHI,pts_std,6.25
 CHI,CHI D/ST,DEF,CHI,sack,2.35
 CHI,CHI D/ST,DEF,CHI,tkl_loss,4.53
-CHI,CHI D/ST,DEF,CHI,yds_allow,394.44
+CHI,CHI D/ST,DEF,CHI,yds_allow,394.56
 CHI,CHI D/ST,DEF,CHI,yds_allow_350_399,1
 NE,NE D/ST,DEF,NE,adp_dd_ppr,999
 NE,NE D/ST,DEF,NE,blk_kick,0.04
@@ -991,7 +991,7 @@ NE,NE D/ST,DEF,NE,pts_std,4.74
 NE,NE D/ST,DEF,NE,sack,1.68
 NE,NE D/ST,DEF,NE,st_td,0.04
 NE,NE D/ST,DEF,NE,tkl_loss,3.21
-NE,NE D/ST,DEF,NE,yds_allow,397.85
+NE,NE D/ST,DEF,NE,yds_allow,397.61
 NE,NE D/ST,DEF,NE,yds_allow_350_399,1
 NYG,NYG D/ST,DEF,NYG,adp_dd_ppr,999
 NYG,NYG D/ST,DEF,NYG,blk_kick,0.05
@@ -1013,7 +1013,7 @@ NYG,NYG D/ST,DEF,NYG,pts_ppr,4.96
 NYG,NYG D/ST,DEF,NYG,pts_std,4.96
 NYG,NYG D/ST,DEF,NYG,sack,1.93
 NYG,NYG D/ST,DEF,NYG,tkl_loss,3.31
-NYG,NYG D/ST,DEF,NYG,yds_allow,407.6
+NYG,NYG D/ST,DEF,NYG,yds_allow,407.67
 NYG,NYG D/ST,DEF,NYG,yds_allow_400_449,1
 PHI,PHI D/ST,DEF,PHI,adp_dd_ppr,999
 PHI,PHI D/ST,DEF,PHI,blk_kick,0.05
@@ -1057,7 +1057,7 @@ TEN,TEN D/ST,DEF,TEN,pts_ppr,5.63
 TEN,TEN D/ST,DEF,TEN,pts_std,5.63
 TEN,TEN D/ST,DEF,TEN,sack,2.24
 TEN,TEN D/ST,DEF,TEN,tkl_loss,4.41
-TEN,TEN D/ST,DEF,TEN,yds_allow,372.48
+TEN,TEN D/ST,DEF,TEN,yds_allow,372.7
 TEN,TEN D/ST,DEF,TEN,yds_allow_350_399,1
 SEA,SEA D/ST,DEF,SEA,adp_dd_ppr,999
 SEA,SEA D/ST,DEF,SEA,blk_kick,0.05
@@ -1083,7 +1083,7 @@ SEA,SEA D/ST,DEF,SEA,sack,2.12
 SEA,SEA D/ST,DEF,SEA,safe,0.05
 SEA,SEA D/ST,DEF,SEA,st_td,0.05
 SEA,SEA D/ST,DEF,SEA,tkl_loss,4.05
-SEA,SEA D/ST,DEF,SEA,yds_allow,300.27
+SEA,SEA D/ST,DEF,SEA,yds_allow,300.29
 SEA,SEA D/ST,DEF,SEA,yds_allow_300_349,1
 11533,Brandon Aubrey,K,DAL,adp_dd_ppr,999
 11533,Brandon Aubrey,K,DAL,fga,2.27
@@ -1145,7 +1145,7 @@ DAL,DAL D/ST,DEF,DAL,pts_std,4.06
 DAL,DAL D/ST,DEF,DAL,sack,1.97
 DAL,DAL D/ST,DEF,DAL,st_td,0.05
 DAL,DAL D/ST,DEF,DAL,tkl_loss,3.19
-DAL,DAL D/ST,DEF,DAL,yds_allow,413.06
+DAL,DAL D/ST,DEF,DAL,yds_allow,413.08
 DAL,DAL D/ST,DEF,DAL,yds_allow_400_449,1
 5838,Phillip Andersen,K,NA,adp_dd_ppr,1000
 12180,Alex McNulty,K,NA,adp_dd_ppr,1000
