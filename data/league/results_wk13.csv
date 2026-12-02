@@ -7,10 +7,10 @@ week,matchup_id,manager,player,pos,points,started
 13,2,jezz281,Konata Mumpfield,WR,0,TRUE
 13,2,jezz281,Sam Roush,TE,0,FALSE
 13,2,jezz281,Emmett Johnson,RB,0,FALSE
-13,2,jezz281,Kaelon Black,RB,0,FALSE
 13,2,jezz281,Jared Goff,QB,0,TRUE
 13,2,jezz281,A.J. Brown,WR,0,FALSE
 13,2,jezz281,Deebo Samuel Sr.,WR,0,FALSE
+13,2,jezz281,Mac Jones,QB,0,FALSE
 13,2,jezz281,Rhamondre Stevenson,RB,0,TRUE
 13,2,jezz281,Trey McBride,TE,0,TRUE
 13,2,jezz281,George Pickens,WR,0,TRUE
@@ -57,19 +57,19 @@ week,matchup_id,manager,player,pos,points,started
 13,4,theNastyJK,Malik Nabers,WR,0,TRUE
 13,4,theNastyJK,Quinshon Judkins,RB,0,FALSE
 13,4,theNastyJK,Luther Burden III,WR,0,TRUE
-13,4,theNastyJK,Jacory Croskey-Merritt,RB,0,FALSE
-13,4,theNastyJK,Tyler Shough,QB,0,TRUE
+13,4,theNastyJK,Jacory Croskey-Merritt,RB,0,TRUE
 13,4,theNastyJK,Fernando Mendoza,QB,0,FALSE
 13,4,theNastyJK,Jadarian Price,RB,0,FALSE
 13,4,theNastyJK,Sam Darnold,QB,0,TRUE
+13,4,theNastyJK,Mike Gesicki,TE,0,TRUE
 13,4,theNastyJK,Evan McPherson,K,0,TRUE
 13,4,theNastyJK,Garrett Wilson,WR,0,FALSE
 13,4,theNastyJK,Malik Willis,QB,0,FALSE
 13,4,theNastyJK,Jahmyr Gibbs,RB,0,TRUE
-13,4,theNastyJK,Michael Mayer,TE,0,TRUE
+13,4,theNastyJK,Michael Mayer,TE,0,FALSE
 13,4,theNastyJK,Zach Charbonnet,RB,0,TRUE
-13,4,theNastyJK,KC D/ST,DEF,0,FALSE
-13,4,theNastyJK,LAR D/ST,DEF,0,TRUE
+13,4,theNastyJK,KC D/ST,DEF,0,TRUE
+13,4,theNastyJK,LAR D/ST,DEF,0,FALSE
 13,3,JLstorm1,Braelon Allen,RB,0,FALSE
 13,3,JLstorm1,Cam Little,K,0,TRUE
 13,3,JLstorm1,Ollie Gordon II,RB,0,FALSE
@@ -134,7 +134,7 @@ week,matchup_id,manager,player,pos,points,started
 13,5,LeJohnBrains,Samaje Perine,RB,0,TRUE
 13,5,LeJohnBrains,Baker Mayfield,QB,0,TRUE
 13,5,LeJohnBrains,DJ Moore,WR,0,TRUE
-13,5,LeJohnBrains,T.J. Hockenson,TE,0,FALSE
+13,5,LeJohnBrains,T.J. Hockenson,TE,0,TRUE
 13,5,LeJohnBrains,Drew Lock,QB,0,FALSE
 13,5,LeJohnBrains,Joe Burrow,QB,0,TRUE
 13,5,LeJohnBrains,DeVonta Smith,WR,0,TRUE
