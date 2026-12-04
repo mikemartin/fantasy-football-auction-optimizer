@@ -42,7 +42,6 @@ week,matchup_id,manager,player,pos,points,started
 13,5,themikemartin,Stefon Diggs,WR,0,TRUE
 13,5,themikemartin,Christian McCaffrey,RB,0,TRUE
 13,5,themikemartin,Tony Pollard,RB,0,TRUE
-13,5,themikemartin,Devin Singletary,RB,0,FALSE
 13,5,themikemartin,D'Andre Swift,RB,0,TRUE
 13,5,themikemartin,Jordan Love,QB,0,TRUE
 13,5,themikemartin,Jonathan Taylor,RB,0,FALSE
@@ -72,17 +71,17 @@ week,matchup_id,manager,player,pos,points,started
 13,4,theNastyJK,LAR D/ST,DEF,0,FALSE
 13,3,JLstorm1,Braelon Allen,RB,0,FALSE
 13,3,JLstorm1,Cam Little,K,0,TRUE
-13,3,JLstorm1,Ollie Gordon II,RB,0,FALSE
+13,3,JLstorm1,Ollie Gordon II,RB,0,TRUE
 13,3,JLstorm1,Tetairoa McMillan,WR,0,TRUE
 13,3,JLstorm1,Caleb Douglas,WR,0,FALSE
 13,3,JLstorm1,Jonah Coleman,RB,0,TRUE
-13,3,JLstorm1,Jacoby Brissett,QB,0,TRUE
+13,3,JLstorm1,Jacoby Brissett,QB,0,FALSE
 13,3,JLstorm1,Lamar Jackson,QB,0,FALSE
-13,3,JLstorm1,Justin Herbert,QB,0,FALSE
+13,3,JLstorm1,Justin Herbert,QB,0,TRUE
 13,3,JLstorm1,Jaylen Waddle,WR,0,TRUE
 13,3,JLstorm1,Ja'Marr Chase,WR,0,TRUE
 13,3,JLstorm1,Alec Pierce,WR,0,FALSE
-13,3,JLstorm1,Breece Hall,RB,0,TRUE
+13,3,JLstorm1,Breece Hall,RB,0,FALSE
 13,3,JLstorm1,Chig Okonkwo,TE,0,TRUE
 13,3,JLstorm1,Jordan Mason,RB,0,FALSE
 13,3,JLstorm1,Bryce Young,QB,0,TRUE
@@ -103,7 +102,6 @@ week,matchup_id,manager,player,pos,points,started
 13,1,Rowdy17,Javonte Williams,RB,0,TRUE
 13,1,Rowdy17,Chris Olave,WR,0,TRUE
 13,1,Rowdy17,Parker Washington,WR,0,FALSE
-13,1,Rowdy17,Josh Downs,WR,0,FALSE
 13,1,Rowdy17,C.J. Stroud,QB,0,FALSE
 13,1,Rowdy17,HOU D/ST,DEF,0,TRUE
 13,1,dm98,Jayden Daniels,QB,0,TRUE
@@ -140,22 +138,22 @@ week,matchup_id,manager,player,pos,points,started
 13,5,LeJohnBrains,DeVonta Smith,WR,0,TRUE
 13,5,LeJohnBrains,Bijan Robinson,RB,0,TRUE
 13,5,LeJohnBrains,BUF D/ST,DEF,0,TRUE
-13,3,Wenzo3030,Xavier Gipson,WR,0,FALSE
 13,3,Wenzo3030,Drake Maye,QB,0,FALSE
 13,3,Wenzo3030,J.J. McCarthy,QB,0,FALSE
-13,3,Wenzo3030,Tyler Warren,TE,0,TRUE
+13,3,Wenzo3030,Tyler Warren,TE,0,FALSE
 13,3,Wenzo3030,Cam Ward,QB,0,TRUE
+13,3,Wenzo3030,Drew Stevens,K,0,TRUE
 13,3,Wenzo3030,Davante Adams,WR,0,FALSE
 13,3,Wenzo3030,Chris Godwin Jr.,WR,0,FALSE
 13,3,Wenzo3030,Josh Allen,QB,0,TRUE
-13,3,Wenzo3030,Mark Andrews,TE,0,FALSE
-13,3,Wenzo3030,DK Metcalf,WR,0,FALSE
-13,3,Wenzo3030,Matt Gay,K,0,TRUE
+13,3,Wenzo3030,Dalton Schultz,TE,0,TRUE
+13,3,Wenzo3030,DK Metcalf,WR,0,TRUE
+13,3,Wenzo3030,Matt Gay,K,0,FALSE
 13,3,Wenzo3030,Chuba Hubbard,RB,0,TRUE
 13,3,Wenzo3030,Drake London,WR,0,TRUE
 13,3,Wenzo3030,Kyren Williams,RB,0,TRUE
-13,3,Wenzo3030,Kenneth Walker III,RB,0,FALSE
-13,3,Wenzo3030,Zay Flowers,WR,0,TRUE
+13,3,Wenzo3030,Kenneth Walker III,RB,0,TRUE
+13,3,Wenzo3030,Zay Flowers,WR,0,FALSE
 13,3,Wenzo3030,SF D/ST,DEF,0,TRUE
 13,2,Elasticschnit,Dalton Kincaid,TE,0,TRUE
 13,2,Elasticschnit,Bo Nix,QB,0,FALSE
