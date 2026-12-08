@@ -1,4 +1,4 @@
 "data_src","median_pts","scale_factor","flagged","rescale_applied"
-"CBS",52.8,0.795,FALSE,FALSE
-"ESPN",48.4,0.868,FALSE,FALSE
-"FanDuel",42,1,FALSE,FALSE
+"CBS",44.4,0.953,FALSE,FALSE
+"ESPN",43.4,0.975,FALSE,FALSE
+"FanDuel",42.3,1,FALSE,FALSE
