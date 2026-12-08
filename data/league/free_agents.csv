@@ -1,16 +1,16 @@
 player_id,player,pos,nfl_team,status
 6918,Salvon Ahmed,RB,CHI,
 11649,Kendall Milton,RB,CIN,
-6783,Jerry Jeudy,WR,CLE,Questionable
+6783,Jerry Jeudy,WR,CLE,
 13600,Tyren Montgomery,WR,TEN,
 11616,Jacob Cowing,WR,SF,
-9504,Kayshon Boutte,WR,HOU,Questionable
-11439,Jaleel McLaughlin,RB,LAC,
+9504,Kayshon Boutte,WR,HOU,Out
+11439,Jaleel McLaughlin,RB,LAC,Out
 13302,Adam Randall,RB,BAL,Out
 11629,Devontez Walker,WR,BAL,
 13295,Behren Morton,QB,NE,
 12493,Oronde Gadsden,TE,LAC,
-12699,LaJohntay Wester,WR,NYG,
+12699,LaJohntay Wester,WR,NYG,Out
 11304,E.J. Jenkins,TE,ATL,
 19,Joe Flacco,QB,CIN,
 4054,Mo Alie-Cox,TE,IND,IR
@@ -30,9 +30,9 @@ player_id,player,pos,nfl_team,status
 NE,NE D/ST,DEF,NE,
 12925,Jamaal Pritchett,WR,NYJ,
 7262,Jalen Morton,QB,IND,
-8119,Jahan Dotson,WR,ATL,Questionable
+8119,Jahan Dotson,WR,ATL,Out
 8194,Jashaun Corbin,RB,DAL,
-13418,Robert Henry Jr.,RB,WAS,
+13418,Robert Henry Jr.,RB,WAS,Out
 12542,Efton Chism III,WR,NE,
 8136,Rachaad White,RB,WAS,
 11610,Malik Washington,WR,MIA,IR
@@ -49,7 +49,7 @@ NE,NE D/ST,DEF,NE,
 12374,Brenden Bates,TE,JAX,
 13554,CJ Williams,WR,JAX,
 13270,CJ Daniels,WR,LAR,
-11647,Kimani Vidal,RB,LAC,Doubtful
+11647,Kimani Vidal,RB,LAC,Out
 13273,Josh Cuevas,TE,BAL,
 13282,Jack Endries,TE,CIN,
 7608,Khalil Herbert,RB,ATL,
@@ -61,9 +61,10 @@ NE,NE D/ST,DEF,NE,
 13047,Jacardia Wright,RB,SEA,Out
 13318,Noah Thomas,WR,CIN,
 BAL,BAL D/ST,DEF,BAL,
-13380,Brenen Thompson,WR,LAC,Questionable
+13380,Brenen Thompson,WR,LAC,IR
 2944,Matt LaCosse,TE,NE,
-13400,Justin Joly,TE,MIA,
+13400,Justin Joly,TE,MIA,Out
+11931,Austin Reed,QB,BAL,
 2197,Brandin Cooks,WR,SF,
 5870,Daniel Jones,QB,ATL,
 13421,Eli Raridon,TE,NE,
@@ -75,7 +76,6 @@ BAL,BAL D/ST,DEF,BAL,
 13268,Elijah Sarratt,WR,BAL,Out
 12535,Isaac TeSlaa,WR,DET,
 12491,Corey Kiner,RB,NE,
-6130,Devin Singletary,RB,NYG,
 5004,Ito Smith,RB,DAL,
 12356,Jabari Small,RB,DET,
 6904,Jalen Hurts,QB,PHI,IR
@@ -84,9 +84,9 @@ BAL,BAL D/ST,DEF,BAL,
 13347,Demond Claiborne,RB,MIN,IR
 12475,Ricky White III,WR,SEA,
 11806,Casey Washington,WR,CAR,
-6111,Jake Browning,QB,LAC,
+6111,Jake Browning,QB,LAC,Out
 11273,Ben VanSumeren,RB,KC,IR
-7583,Sam Ehlinger,QB,DEN,
+7583,Sam Ehlinger,QB,DEN,Out
 13438,DeaMonte Trayanum,RB,NYJ,
 4744,Barrett Burns,TE,BAL,
 10232,Michael Wilson,WR,ARI,IR
@@ -110,11 +110,11 @@ IND,IND D/ST,DEF,IND,
 7066,K.J. Osborn,WR,TEN,
 1979,Blake Bortles,QB,NO,
 260,Josh Johnson,QB,ARI,
-13557,Athan Kaliakmanis,QB,WAS,
+13557,Athan Kaliakmanis,QB,WAS,Out
 8259,Cameron Dicker,K,LAC,
 10220,Will Mallory,TE,IND,Out
 13249,Thomas Gordon,TE,DET,
-8110,Jake Ferguson,TE,DAL,Questionable
+8110,Jake Ferguson,TE,DAL,Out
 7842,Luke Farrell,TE,SF,
 7048,Benny LeMay,RB,CLE,
 3239,Bronson Kaufusi,TE,GB,
@@ -130,7 +130,7 @@ ARI,ARI D/ST,DEF,ARI,
 8177,Grant Calcaterra,TE,PHI,
 8125,Calvin Austin III,WR,NYG,IR
 7746,Austin Trammell,WR,JAX,
-7587,Dyami Brown,WR,WAS,IR
+7587,Dyami Brown,WR,WAS,
 13422,Jaren Kanak,TE,TEN,IR
 LV,LV D/ST,DEF,LV,
 8117,Jalen Tolbert,WR,MIA,
@@ -144,20 +144,20 @@ LV,LV D/ST,DEF,LV,
 11237,Jacob Saylors,RB,DET,
 8414,Britain Covey,WR,PHI,
 8523,Nick Muse,TE,ATL,
-9501,DeMario Douglas,WR,NE,
+9501,DeMario Douglas,WR,NE,Questionable
 8180,Jalen Nailor,WR,LV,
-1737,Case Keenum,QB,CHI,
+1737,Case Keenum,QB,CHI,Out
 9486,Dontayvion Wicks,WR,PHI,IR
 NYJ,NYJ D/ST,DEF,NYJ,
 13199,Montorie Foster Jr.,WR,SEA,
 12455,Brashard Smith,RB,KC,IR
 10937,Jake Moody,K,ATL,
-13428,Joey Aguilar,QB,ARI,
+13428,Joey Aguilar,QB,ARI,Out
 13349,Eli Stowers,TE,PHI,
-11618,Jalen McMillan,WR,TB,IR
+11618,Jalen McMillan,WR,TB,
 4219,Jeremy McNichols,RB,WAS,IR
 10983,Sean Clifford,QB,CIN,
-9480,Brenton Strange,TE,JAX,Questionable
+9480,Brenton Strange,TE,JAX,Out
 12545,Tyler Shough,QB,NO,Out
 827,Tyrod Taylor,QB,GB,
 13432,Khalil Dinkins,TE,SF,
@@ -171,13 +171,13 @@ NYJ,NYJ D/ST,DEF,NYJ,
 12897,Nate Carter,RB,KC,
 5223,Caleb Scott,WR,TEN,
 9999,Will Levis,QB,NYJ,
-12509,Tre' Harris,WR,LAC,Questionable
-5947,Jakobi Meyers,WR,JAX,Questionable
+12509,Tre' Harris,WR,LAC,
+5947,Jakobi Meyers,WR,JAX,
 12946,Dontae Fleming,WR,NYG,
 14026,DJ Herman,RB,MIA,
 11651,Isaac Guerendo,RB,SF,PUP
 14020,Dean Patterson IV,WR,TB,
-13272,Carson Beck,QB,ARI,Doubtful
+13272,Carson Beck,QB,ARI,Out
 12700,Gavin Bartholomew,TE,MIN,
 3271,Tyler Higbee,TE,LAR,
 12761,Jordan Moore,WR,CIN,
@@ -192,22 +192,22 @@ DAL,DAL D/ST,DEF,DAL,
 5973,Josh Oliver,TE,MIN,IR
 12884,Quincy Skinner Jr.,WR,GB,
 13603,Gregory Desrosiers Jr.,RB,NYG,
-11650,Luke McCaffrey,WR,WAS,Questionable
+11650,Luke McCaffrey,WR,WAS,Out
 4195,Jake Elliott,K,PHI,
-7021,Rico Dowdle,RB,PIT,
+7021,Rico Dowdle,RB,PIT,Out
 11895,Mason Tipton,WR,NO,PUP
 11630,Roman Wilson,WR,PIT,
 7083,Tyler Huntley,QB,BAL,IR
 12735,Caleb Lohner,TE,DEN,IR
-8135,Treylon Burks,WR,WAS,Questionable
-7694,Tommy Tremble,TE,CAR,Questionable
+8135,Treylon Burks,WR,WAS,
+7694,Tommy Tremble,TE,CAR,
 10215,Jake Haener,QB,NYG,
-11597,Theo Johnson,TE,NYG,
+11597,Theo Johnson,TE,NYG,Out
 13325,Jordan Hudson,WR,DAL,
 7596,Elijah Moore,WR,PHI,
 8799,Zaire Mitchell-Paden,TE,CLE,
-4663,Austin Ekeler,RB,WAS,Questionable
-9511,Keaton Mitchell,RB,LAC,Questionable
+4663,Austin Ekeler,RB,WAS,
+9511,Keaton Mitchell,RB,LAC,
 13311,Chris Bell,WR,MIA,
 7521,Chris Blair,WR,ATL,
 12543,Tahj Brooks,RB,CIN,
@@ -216,7 +216,7 @@ DAL,DAL D/ST,DEF,DAL,
 1604,Nick Williams,WR,DEN,
 WAS,WAS D/ST,DEF,WAS,
 8225,Daniel Bellinger,TE,TEN,
-5938,Lil'Jordan Humphrey,WR,DEN,
+5938,Lil'Jordan Humphrey,WR,DEN,Out
 12504,Kaleb Johnson,RB,GB,
 12079,Treyton Welch,TE,NO,
 11644,Cody Schrader,RB,DEN,
@@ -225,29 +225,28 @@ WAS,WAS D/ST,DEF,WAS,
 12171,British Brooks,RB,HOU,IR
 8013,Tim Jones,WR,JAX,
 13074,Isaiah Neyor,WR,GB,
-13415,Haynes King,QB,CAR,
-6185,Easton Stick,QB,TB,
+13415,Haynes King,QB,CAR,Out
+6185,Easton Stick,QB,TB,Out
 LAC,LAC D/ST,DEF,LAC,
 7562,Tutu Atwell,WR,LAR,
 7149,Tommy Stevens,TE,NYG,
-12523,Jimmy Horn Jr.,WR,CLE,
+12523,Jimmy Horn Jr.,WR,CLE,Out
 13401,Michael Trigg,TE,DAL,
 8254,Julius Chestnut,RB,TEN,
 8107,Nikola Kalinic,TE,CHI,IR
-12489,RJ Harvey,RB,DEN,IR
 8223,Velus Jones Jr.,WR,SEA,
 7535,Hunter Long,TE,ARI,
 12482,Savion Williams,WR,GB,
 8088,Kalif Jackson,TE,MIA,
 11384,Owen Wright,RB,LV,
-13423,Eli Heidenreich,RB,PIT,
+13423,Eli Heidenreich,RB,PIT,Out
 11959,Bryce Oliver,WR,HOU,
 13424,Seth McGowan,RB,IND,Out
 8253,Deven Thompkins,WR,LV,
 11964,Dayton Wade,WR,MIN,
 8861,Irvin Charles,WR,SEA,
 4351,Tim Patrick,WR,NYJ,
-13335,Cole Payton,QB,PHI,
+13335,Cole Payton,QB,PHI,Out
 9220,Evan Hull,RB,ARI,
 11596,Ben Sinnott,TE,WAS,
 1706,Jack Doyle,TE,IND,
@@ -255,21 +254,22 @@ LAC,LAC D/ST,DEF,LAC,
 8143,Jerome Ford,RB,ARI,
 12496,Tai Felton,WR,MIN,
 12656,Robbie Ouzts,RB,SEA,IR
+6847,Devin Duvernay,WR,BAL,
 2750,DeAndre Carter,WR,DET,
 13321,Dan Villari,TE,LAR,
 10226,Andrei Iosivas,WR,CIN,
 13116,Tre Watson,TE,MIA,
 12765,Keleki Latu,TE,BUF,
-11617,Malachi Corley,WR,CLE,Questionable
+11617,Malachi Corley,WR,CLE,Out
+TB,TB D/ST,DEF,TB,
 4981,Calvin Ridley,WR,TEN,
 7946,Jack Stoll,TE,LAR,
 13417,De'Zhaun Stribling,WR,SF,IR
 10224,Brayden Willis,TE,SF,
 8160,Kenny Pickett,QB,CAR,
 9479,Darnell Washington,TE,PIT,
-11577,Will Shipley,RB,PHI,Questionable
-12540,Chimere Dike,WR,TEN,Questionable
-CLE,CLE D/ST,DEF,CLE,
+11577,Will Shipley,RB,PHI,
+12540,Chimere Dike,WR,TEN,IR
 13307,Marlin Klein,TE,HOU,
 6699,Gunner Olszewski,WR,NYG,IR
 4263,Elijah McGuire,RB,KC,
@@ -286,17 +286,17 @@ CLE,CLE D/ST,DEF,CLE,
 12641,Jaylin Lane,WR,WAS,IR
 10213,Tre Tucker,WR,LV,
 13696,Ja'Mori Maclin,WR,BUF,
-7536,Quintin Morris,TE,JAX,Questionable
+13286,Jadarian Price,RB,SEA,Out
+7536,Quintin Morris,TE,JAX,
 13339,Davon Booth,RB,IND,
 6964,Sean McKeon,TE,IND,
 11648,Kedon Slovis,QB,ARI,
-3214,Hunter Henry,TE,NE,
 3976,Mitchell Trubisky,QB,TEN,
 13416,Roman Hemby,RB,LV,
 13356,Trebor Peña,WR,JAX,
 12508,Jaxson Dart,QB,NYG,IR
 4066,Evan Engram,TE,DEN,
-13670,Harrison Wallace III,WR,ARI,Questionable
+13670,Harrison Wallace III,WR,ARI,
 3048,Chris Manhertz,TE,NYG,
 12787,Josh Williams,RB,TB,
 8227,Teagan Quitoriano,TE,ARI,
@@ -306,14 +306,14 @@ CLE,CLE D/ST,DEF,CLE,
 13392,Jeff Caldwell,WR,KC,IR
 6866,KJ Hill,WR,LAC,
 6920,Isaiah Hodgins,WR,PIT,
-10225,Jonathan Mingo,WR,DAL,Questionable
+10225,Jonathan Mingo,WR,DAL,Out
 12470,Riley Leonard,QB,IND,
 12473,Mitchell Evans,TE,CAR,
 ATL,ATL D/ST,DEF,ATL,
-13277,CJ Donaldson,RB,NO,
+13277,CJ Donaldson,RB,NO,Questionable
 5917,Mecole Hardman Jr.,WR,IND,
 12460,Antwane Wells Jr.,WR,ATL,
-5022,Dallas Goedert,TE,PHI,Doubtful
+5022,Dallas Goedert,TE,PHI,Out
 CAR,CAR D/ST,DEF,CAR,
 13042,Xavier Guillory,WR,CLE,
 13414,Kaelon Black,RB,SF,
@@ -323,9 +323,9 @@ CAR,CAR D/ST,DEF,CAR,
 4189,Eric Saubert,TE,SEA,
 12863,Andrew Armstrong,WR,KC,
 5133,Tyler Conklin,TE,DET,
-8917,KaVontae Turpin,WR,DAL,Questionable
+8917,KaVontae Turpin,WR,DAL,Out
 11655,Tyrone Tracy Jr.,RB,NYG,IR
-12775,Max Brosmer,QB,MIN,
+12775,Max Brosmer,QB,MIN,Out
 12901,Patrick Herbert,TE,LAC,
 6957,James Proche II,WR,TEN,
 JAX,JAX D/ST,DEF,JAX,
@@ -348,7 +348,7 @@ JAX,JAX D/ST,DEF,JAX,
 1945,Chris Boswell,K,PIT,
 12457,Jaydon Blue,RB,PHI,
 7039,Cody White,WR,MIN,
-4177,Mack Hollins,WR,NE,Questionable
+4177,Mack Hollins,WR,NE,
 13825,Malik McClain,WR,NYJ,
 11371,Julian Hill,TE,NE,IR
 8250,Tay Martin,WR,DET,
@@ -367,31 +367,31 @@ JAX,JAX D/ST,DEF,JAX,
 11201,Blake Whiteheart,TE,CLE,
 11299,Zavier Scott,RB,CHI,IR
 13779,Al-Jay Henderson,RB,NYJ,
-4039,Cooper Kupp,WR,SEA,Questionable
+4039,Cooper Kupp,WR,SEA,
 7610,Trey Lance,QB,LAC,IR
 12483,Jack Bech,WR,LV,
 NO,NO D/ST,DEF,NO,
 13313,Emmanuel Henderson Jr.,WR,SEA,
-7568,Brevin Jordan,TE,HOU,Questionable
+7568,Brevin Jordan,TE,HOU,
 5985,Foster Moreau,TE,HOU,
 GB,GB D/ST,DEF,GB,
-13429,Seydou Traore,TE,MIA,
+13429,Seydou Traore,TE,MIA,Out
 13904,Jacob De Jesus,WR,SEA,
-10234,Derius Davis,WR,LAC,Questionable
+10234,Derius Davis,WR,LAC,Out
 7531,Feleipe Franks,TE,CAR,
 10444,Cedric Tillman,WR,NO,
 7090,Darnell Mooney,WR,NYG,
 7612,Dee Eskridge,WR,MIN,
 12480,Moliki Matavao,TE,NO,IR
-11628,Marvin Harrison Jr.,WR,HOU,Questionable
+11628,Marvin Harrison Jr.,WR,HOU,
 10210,Cameron Latu,TE,NE,
-2306,Jameis Winston,QB,NYG,Questionable
+2306,Jameis Winston,QB,NYG,
 4924,Zach Terrell,QB,BAL,
 13032,Marshall Lang,TE,MIN,
-1479,Keenan Allen,WR,SF,
+1479,Keenan Allen,WR,SF,Questionable
 3258,Nick Vannett,TE,BAL,
 1264,Justin Tucker,K,KC,
-12477,Kurtis Rourke,QB,SF,
+12477,Kurtis Rourke,QB,SF,Out
 7204,Reggie Gilliam,RB,NE,Questionable
 13394,Josh Cameron,WR,JAX,
 6167,Jordan Scarlett,RB,MIA,
@@ -405,13 +405,13 @@ GB,GB D/ST,DEF,GB,
 12969,Lan Larison,RB,NE,
 8423,Brittain Brown,RB,CHI,IR
 11653,Charlie Smyth,K,NO,
-13320,Zachariah Branch,WR,ATL,Questionable
+13320,Zachariah Branch,WR,ATL,
 12541,Dont'e Thornton Jr.,WR,LV,Out
 12732,Dominic Lovett,WR,DET,
 7891,Brock Wright,TE,DET,
 13420,Bryce Lance,WR,NO,
 11593,Brevyn Spann-Ford,TE,DAL,
-12634,Jordan Watkins,WR,SF,Questionable
+12634,Jordan Watkins,WR,SF,
 7103,Tavien Feaster,RB,ARI,
 4930,Franko House,TE,CHI,
 13405,Kaytron Allen,RB,MIA,
@@ -426,7 +426,7 @@ GB,GB D/ST,DEF,GB,
 13419,Jaydn Ott,RB,KC,
 12939,Anthony Tyus III,RB,CAR,
 8129,Dameon Pierce,RB,CHI,
-11581,MarShawn Lloyd,RB,GB,
+11581,MarShawn Lloyd,RB,GB,Out
 13303,Cade Klubnik,QB,NYJ,
 4080,Zay Jones,WR,ARI,
 12538,Brady Cook,QB,MIA,
@@ -435,7 +435,6 @@ GB,GB D/ST,DEF,GB,
 13726,Camden Brown,WR,DAL,
 12536,Jaylin Noel,WR,HOU,IR
 10223,Eric Gray,RB,IND,
-12492,Pat Bryant,WR,DEN,
 6826,Cole Kmet,TE,CHI,IR
 11058,Blake Grupe,K,LAR,IR
 13276,Omar Cooper Jr.,WR,NYJ,Out
@@ -461,7 +460,7 @@ GB,GB D/ST,DEF,GB,
 1642,Levine Toilolo,TE,NYG,
 13597,Matthew Caldwell,QB,LAR,IR
 8849,Tanner Conner,TE,NE,
-13533,Barion Brown,WR,NO,
+13533,Barion Brown,WR,NO,Questionable
 5189,Eddy Pineiro,K,SF,
 13101,Gage Larvadain,WR,BAL,
 11631,Brian Thomas Jr.,WR,JAX,
@@ -484,7 +483,7 @@ MIA,MIA D/ST,DEF,MIA,
 7075,Charlie Woerner,TE,ATL,
 12502,Gunnar Helm,TE,TEN,
 7571,Rashod Bateman,WR,BAL,Questionable
-13577,Dallen Bentley,TE,DEN,
+13577,Dallen Bentley,TE,DEN,Out
 8924,Thomas Odukoya,TE,KC,
 11306,Xavier Gipson,WR,NYG,
 4950,Christian Kirk,WR,SF,IR
@@ -508,9 +507,9 @@ MIA,MIA D/ST,DEF,MIA,
 3333,Temarrick Hemingway,TE,WAS,
 PHI,PHI D/ST,DEF,PHI,
 8123,Hassan Haskins,RB,CLE,
-3161,Carson Wentz,QB,MIN,
+3161,Carson Wentz,QB,MIN,Out
 12705,Graham Mertz,QB,HOU,IR
-7600,Pat Freiermuth,TE,PIT,Questionable
+7600,Pat Freiermuth,TE,PIT,
 8527,Dareke Young,WR,LV,
 11199,Emari Demercado,RB,HOU,
 12860,Theo Wease Jr.,WR,LAC,
@@ -519,19 +518,18 @@ PHI,PHI D/ST,DEF,PHI,
 12486,Dillon Gabriel,QB,CLE,
 10212,Josh Whyle,TE,GB,IR
 11381,Travis Vokolek,TE,ARI,
-11729,Sione Vaki,RB,DET,
 11562,Spencer Rattler,QB,NO,
 8230,Ty Chandler,RB,NO,IR
 6011,Gardner Minshew II,QB,ARI,IR
 6136,Jarrett Stidham,QB,DEN,
 12494,Kyle McCord,QB,MIA,
 11626,Xavier Legette,WR,CAR,IR
-11637,Keon Coleman,WR,BUF,
+11637,Keon Coleman,WR,BUF,Out
 9489,Justin Shorter,WR,PHI,
 11573,Frank Gore Jr.,RB,BUF,
 13408,Tanner Koziol,TE,JAX,
 12817,Jake Briningstool,TE,KC,
-5857,Noah Fant,TE,NO,Questionable
+5857,Noah Fant,TE,NO,
 12500,Quinn Ewers,QB,JAX,
 5154,Trent Sherfield,WR,BUF,
 12520,Xavier Restrepo,WR,TEN,
@@ -545,9 +543,9 @@ PHI,PHI D/ST,DEF,PHI,
 13404,Garrett Nussmeier,QB,KC,Out
 11942,Colson Yankoff,TE,WAS,
 13436,Kentrel Bullock,RB,CIN,
-3202,Austin Hooper,TE,ATL,
+3202,Austin Hooper,TE,ATL,Questionable
 11377,Tyrell Shavers,WR,BUF,
-11600,Ja'Tavion Sanders,TE,CAR,
+11600,Ja'Tavion Sanders,TE,CAR,Out
 12713,Andy Borregales,K,NE,
 9230,Tanner McKee,QB,PHI,
 5008,Durham Smythe,TE,BAL,IR
@@ -566,6 +564,7 @@ TEN,TEN D/ST,DEF,TEN,
 12471,DJ Giddens,RB,IND,
 12467,Jordan James,RB,SF,
 8114,Erik Ezukanma,WR,PHI,
+13305,Mike Washington Jr.,RB,LV,
 12938,Jackson Meeks,TE,DET,
 4937,Al Riles,WR,IND,
 12907,Quentin Skinner,WR,PHI,
@@ -579,11 +578,11 @@ TEN,TEN D/ST,DEF,TEN,
 6039,Ty Johnson,RB,BUF,
 6803,Brandon Aiyuk,WR,WAS,
 12544,LeQuint Allen Jr.,RB,JAX,
-8172,Greg Dulcich,TE,MIA,Questionable
+8172,Greg Dulcich,TE,MIA,
 13870,Quentin Moore,TE,WAS,
 11421,Ryan Miller,WR,NE,
 7050,Josiah Deguara,TE,SF,
-4144,Jonnu Smith,TE,GB,Questionable
+4144,Jonnu Smith,TE,GB,
 8126,Wan'Dale Robinson,WR,TEN,IR
 8249,Lucas Krull,TE,DEN,
 13712,Hayden Large,TE,CHI,IR
@@ -598,7 +597,8 @@ TEN,TEN D/ST,DEF,TEN,
 8168,Skyy Moore,WR,GB,
 5045,Courtland Sutton,WR,DEN,
 9497,Jalin Hyatt,WR,NYG,
-8122,Zonovan Knight,RB,ARI,Doubtful
+CHI,CHI D/ST,DEF,CHI,
+8122,Zonovan Knight,RB,ARI,Out
 11508,Princeton Fant,TE,DAL,IR
 11834,Devaughn Vele,WR,NO,
 11789,Joshua Karty,K,LAR,
@@ -629,7 +629,7 @@ TEN,TEN D/ST,DEF,TEN,
 4349,Taquan Mizzell,RB,NYG,
 6798,Jalen Reagor,WR,MIA,
 8756,Brandon Johnson,WR,PIT,
-11320,Nikko Remigio,WR,HOU,Questionable
+11320,Nikko Remigio,WR,HOU,Out
 13308,Bauer Sharp,TE,TB,
 11716,Tip Reiman,TE,ARI,PUP
 13319,Oscar Delp,TE,NO,
@@ -643,25 +643,26 @@ TEN,TEN D/ST,DEF,TEN,
 9227,Israel Abanikanda,RB,DAL,
 11113,Joel Wilson,TE,TEN,
 5970,Greg Dortch,WR,BUF,
-13075,Myles Price,WR,MIN,Questionable
+13075,Myles Price,WR,MIN,Out
 11433,Nate Adkins,TE,DEN,
+9502,Tank Dell,WR,HOU,Questionable
 2307,Marcus Mariota,QB,WAS,
-11056,Jared Wayne,WR,MIA,Questionable
+11056,Jared Wayne,WR,MIA,Out
 8214,Cole Turner,TE,MIA,IR
 4017,Deshaun Watson,QB,CLE,IR
-4464,Nick Mullens,QB,SEA,
+4464,Nick Mullens,QB,SEA,Out
 13011,Brennan Presley,WR,LAR,
 13329,Malik Benson,WR,LV,
 8139,Zamir White,RB,NO,
 11588,Jawhar Jordan,RB,HOU,Out
 5095,Daniel Carlson,K,MIA,
 12510,Jalen Milroe,QB,SEA,
-2505,Darren Waller,TE,CAR,Questionable
+2505,Darren Waller,TE,CAR,
 11034,Jalen Brooks,WR,ARI,IR
 12045,Jack Westover,TE,WAS,
 6451,Stephen Carlson,TE,CHI,
 12670,KeAndre Lambert-Smith,WR,LAC,
-13306,Taylen Green,QB,CLE,
+13306,Taylen Green,QB,CLE,Out
 11256,Tyson Bagent,QB,CHI,
 13770,J. Michael Sturdivant,WR,GB,
 5086,Marquez Valdes-Scantling,WR,DAL,
@@ -673,37 +674,39 @@ TEN,TEN D/ST,DEF,TEN,
 7865,Brandon Smith,WR,PIT,
 13580,Carsen Ryan,TE,CLE,
 12267,Qadir Ismail,WR,CHI,
-11065,Adrian Martinez,QB,SEA,
 4314,Johnny Mundt,TE,PHI,
+7527,Mac Jones,QB,SF,
 13806,Matt Lauter,TE,NO,
 13350,Joe Fagnano,QB,BAL,
-13491,Kaden Wetjen,WR,PIT,
-13289,Drew Allar,QB,PIT,
+13491,Kaden Wetjen,WR,PIT,Out
+13289,Drew Allar,QB,PIT,Out
 6588,Tom Kennedy,WR,DET,IR
 13338,Kevin Coleman Jr.,WR,MIA,
+13322,Sam Roush,TE,CHI,
 12185,Spencer Shrader,K,IND,
 13314,Luke Altmyer,QB,DET,
 11643,Jaylen Wright,RB,MIA,
 13827,Tanner Arkin,TE,NE,
 12658,Jackson Hawes,TE,BUF,
-13602,Jack Strand,QB,ATL,
+13602,Jack Strand,QB,ATL,Out
 12788,Will Sheppard,WR,MIA,
 11506,Jalen Cropper,WR,NO,
 12797,Ahmani Marshall,RB,CAR,
 5374,Justin Watson,WR,KC,
-4033,David Njoku,TE,LAC,Questionable
+9756,Jordan Addison,WR,MIN,Questionable
+4033,David Njoku,TE,LAC,
 13621,Dillon Bell,WR,CLE,
 13324,Matt Hibner,TE,BAL,
 13861,Daniel Sobkowicz,WR,HOU,
 5849,Kyler Murray,QB,MIN,
 5409,Tanner Hudson,TE,CIN,IR
 13663,Wesley Grimes,WR,SF,
-12889,Beaux Collins,WR,ATL,
+12889,Beaux Collins,WR,ATL,Questionable
 11068,Mitch Tinsley,WR,CIN,
-6819,Michael Pittman Jr.,WR,PIT,Questionable
+6819,Michael Pittman Jr.,WR,PIT,
 11575,Ray Davis,RB,BUF,
 11245,Patrick Murtagh,TE,NO,
-7002,Juwan Johnson,TE,NO,Questionable
+7002,Juwan Johnson,TE,NO,
 12485,Tez Johnson,WR,TB,
 13981,Kolbe Katsis,WR,DEN,
 13541,Lewis Bond,WR,HOU,
@@ -717,6 +720,7 @@ TEN,TEN D/ST,DEF,TEN,
 13949,Damon Bankston,RB,MIN,
 5638,Shaq Roland,WR,CHI,
 6427,Ashton Dulin,WR,IND,
+6806,J.K. Dobbins,RB,JAX,
 6828,A.J. Dillon,RB,PHI,
 11820,Devin Culp,TE,MIN,
 13743,Joseph Manjack IV,WR,NYJ,

@@ -229,6 +229,22 @@ week,when_utc,type,status,manager,added,dropped,faab
 12,2026-11-24T08:25:08Z,free_agent,complete,themikemartin,CIN D/ST,BAL D/ST,NA
 12,2026-11-24T08:15:46Z,free_agent,complete,jezz281,Konata Mumpfield,Rachaad White,NA
 12,2026-11-24T08:15:25Z,free_agent,complete,jezz281,Chris Rodriguez Jr.,,NA
+13,2026-12-08T07:51:33Z,free_agent,complete,themikemartin,,Jordan Addison,NA
+13,2026-12-08T08:05:17Z,waiver,complete,jezz281,Hunter Henry,Mark Andrews,2
+13,2026-12-08T08:05:17Z,waiver,complete,jezz281,Sione Vaki,Emanuel Wilson,15
+13,2026-12-08T08:05:17Z,waiver,complete,dm98,Josh Downs,Mike Washington Jr.,11
+13,2026-12-08T08:05:17Z,waiver,failed,dm98,RJ Harvey,,6
+13,2026-12-08T08:05:17Z,waiver,failed,dm98,Pat Bryant,,11
+13,2026-12-08T08:05:17Z,waiver,failed,jezz281,Pat Bryant,,8
+13,2026-12-07T10:34:05Z,free_agent,complete,jezz281,Mark Andrews,Jashaun Corbin,NA
+13,2026-12-08T08:05:17Z,waiver,complete,jezz281,CLE D/ST,TB D/ST,4
+13,2026-12-07T05:47:36Z,free_agent,complete,jezz281,Jashaun Corbin,Rico Dowdle,NA
+13,2026-12-06T23:04:38Z,free_agent,complete,jezz281,Emanuel Wilson,Juwan Johnson,NA
+13,2026-12-06T23:02:57Z,free_agent,complete,jezz281,Rico Dowdle,Sam Roush,NA
+13,2026-12-06T01:21:39Z,free_agent,complete,jezz281,Juwan Johnson,,NA
+13,2026-12-06T01:17:39Z,free_agent,complete,jezz281,,Mac Jones,NA
+13,2026-12-05T21:55:45Z,free_agent,complete,theNastyJK,,Jadarian Price,NA
+13,2026-12-05T02:39:48Z,free_agent,complete,themikemartin,Devin Singletary,CHI D/ST,NA
 13,2026-12-03T20:03:20Z,free_agent,complete,Rowdy17,,Josh Downs,NA
 13,2026-12-03T11:17:35Z,free_agent,complete,Wenzo3030,Drew Stevens,Xavier Gipson,NA
 13,2026-12-03T11:10:27Z,free_agent,complete,Wenzo3030,Dalton Schultz,Mark Andrews,NA
@@ -239,3 +255,5 @@ week,when_utc,type,status,manager,added,dropped,faab
 13,2026-12-01T11:51:03Z,free_agent,complete,Rowdy17,Malachi Fields,,NA
 13,2026-12-01T08:40:20Z,free_agent,complete,jezz281,Sam Roush,NYG D/ST,NA
 13,2026-12-01T08:26:11Z,free_agent,complete,dm98,Shedeur Sanders,GB D/ST,NA
+14,2026-12-08T09:04:00Z,free_agent,complete,dm98,RJ Harvey,Josh Downs,NA
+14,2026-12-08T08:50:34Z,free_agent,complete,dm98,Pat Bryant,Tank Dell,NA
