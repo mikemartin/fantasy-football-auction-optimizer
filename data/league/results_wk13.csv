@@ -1,0 +1,174 @@
+week,matchup_id,manager,player,pos,points,started
+13,2,jezz281,Chris Rodriguez Jr.,RB,2.95,TRUE
+13,2,jezz281,Rashee Rice,WR,8.2,FALSE
+13,2,jezz281,Emanuel Wilson,RB,14.2,FALSE
+13,2,jezz281,Will Reichard,K,14.7,TRUE
+13,2,jezz281,Omarion Hampton,RB,7.15,TRUE
+13,2,jezz281,Kyle Monangai,RB,9.3,FALSE
+13,2,jezz281,Konata Mumpfield,WR,6.3,TRUE
+13,2,jezz281,Sam Roush,TE,0,FALSE
+13,2,jezz281,Emmett Johnson,RB,4,FALSE
+13,2,jezz281,Jared Goff,QB,17.07,TRUE
+13,2,jezz281,A.J. Brown,WR,0,FALSE
+13,2,jezz281,Deebo Samuel Sr.,WR,0,FALSE
+13,2,jezz281,Juwan Johnson,TE,0.3,FALSE
+13,2,jezz281,Rico Dowdle,RB,-0.7,FALSE
+13,2,jezz281,Rhamondre Stevenson,RB,15.35,TRUE
+13,2,jezz281,Trey McBride,TE,11.4,TRUE
+13,2,jezz281,George Pickens,WR,3.3,TRUE
+13,2,jezz281,Brock Purdy,QB,34.07,TRUE
+13,2,jezz281,Chase Brown,RB,9.8,FALSE
+13,2,jezz281,TB D/ST,DEF,8.5,TRUE
+13,4,DrBongstrong,Bhayshul Tuten,RB,0,FALSE
+13,4,DrBongstrong,Derrick Henry,RB,0,FALSE
+13,4,DrBongstrong,Alvin Kamara,RB,0.5,FALSE
+13,4,DrBongstrong,Aaron Jones Sr.,RB,18.05,TRUE
+13,4,DrBongstrong,Matthew Stafford,QB,12.74,TRUE
+13,4,DrBongstrong,Justice Hill,RB,0,FALSE
+13,4,DrBongstrong,Justin Jefferson,WR,35.9,TRUE
+13,4,DrBongstrong,Tyler Bass,K,7.9,TRUE
+13,4,DrBongstrong,Travis Etienne Jr.,RB,16.15,TRUE
+13,4,DrBongstrong,Amon-Ra St. Brown,WR,10.1,TRUE
+13,4,DrBongstrong,Kyle Pitts Sr.,TE,5.4,FALSE
+13,4,DrBongstrong,Isaiah Likely,TE,14.7,TRUE
+13,4,DrBongstrong,Christian Watson,WR,18.3,TRUE
+13,4,DrBongstrong,Isiah Pacheco,RB,0,FALSE
+13,4,DrBongstrong,Anthony Richardson Sr.,QB,0,TRUE
+13,4,DrBongstrong,DET D/ST,DEF,11.5,FALSE
+13,4,DrBongstrong,PIT D/ST,DEF,5,TRUE
+13,5,themikemartin,Jake Bates,K,8.2,TRUE
+13,5,themikemartin,Joe Milton,QB,12.55,TRUE
+13,5,themikemartin,Michael Penix Jr.,QB,0,FALSE
+13,5,themikemartin,Geno Smith,QB,0,FALSE
+13,5,themikemartin,Travis Kelce,TE,4.4,TRUE
+13,5,themikemartin,Stefon Diggs,WR,5,TRUE
+13,5,themikemartin,Christian McCaffrey,RB,23.8,TRUE
+13,5,themikemartin,Tony Pollard,RB,14.45,TRUE
+13,5,themikemartin,Devin Singletary,RB,11.45,FALSE
+13,5,themikemartin,D'Andre Swift,RB,4.25,TRUE
+13,5,themikemartin,Jordan Love,QB,26.76,TRUE
+13,5,themikemartin,Jonathan Taylor,RB,0,FALSE
+13,5,themikemartin,Romeo Doubs,WR,3.9,FALSE
+13,5,themikemartin,Jameson Williams,WR,3.4,FALSE
+13,5,themikemartin,Jaxon Smith-Njigba,WR,5.2,TRUE
+13,5,themikemartin,Jordan Addison,WR,3.1,FALSE
+13,5,themikemartin,CIN D/ST,DEF,8.5,TRUE
+13,4,theNastyJK,Brock Bowers,TE,0,FALSE
+13,4,theNastyJK,Rome Odunze,WR,25.9,TRUE
+13,4,theNastyJK,Malik Nabers,WR,4.7,TRUE
+13,4,theNastyJK,Quinshon Judkins,RB,10.9,FALSE
+13,4,theNastyJK,Luther Burden III,WR,5.5,TRUE
+13,4,theNastyJK,Jacory Croskey-Merritt,RB,13.15,TRUE
+13,4,theNastyJK,Fernando Mendoza,QB,0,FALSE
+13,4,theNastyJK,Sam Darnold,QB,6.28,TRUE
+13,4,theNastyJK,Mike Gesicki,TE,2.2,TRUE
+13,4,theNastyJK,Evan McPherson,K,4,TRUE
+13,4,theNastyJK,Garrett Wilson,WR,0,FALSE
+13,4,theNastyJK,Malik Willis,QB,0,FALSE
+13,4,theNastyJK,Jahmyr Gibbs,RB,23,TRUE
+13,4,theNastyJK,Michael Mayer,TE,0,FALSE
+13,4,theNastyJK,Zach Charbonnet,RB,28.5,TRUE
+13,4,theNastyJK,KC D/ST,DEF,8.5,TRUE
+13,4,theNastyJK,LAR D/ST,DEF,5.5,FALSE
+13,3,JLstorm1,Braelon Allen,RB,0,FALSE
+13,3,JLstorm1,Cam Little,K,3.3,TRUE
+13,3,JLstorm1,Ollie Gordon II,RB,4.35,TRUE
+13,3,JLstorm1,Tetairoa McMillan,WR,20.4,TRUE
+13,3,JLstorm1,Caleb Douglas,WR,10,FALSE
+13,3,JLstorm1,Jonah Coleman,RB,18.55,TRUE
+13,3,JLstorm1,Jacoby Brissett,QB,0,FALSE
+13,3,JLstorm1,Lamar Jackson,QB,0,FALSE
+13,3,JLstorm1,Justin Herbert,QB,5.71,TRUE
+13,3,JLstorm1,Jaylen Waddle,WR,8.35,TRUE
+13,3,JLstorm1,Ja'Marr Chase,WR,25.2,TRUE
+13,3,JLstorm1,Alec Pierce,WR,0,FALSE
+13,3,JLstorm1,Breece Hall,RB,0,FALSE
+13,3,JLstorm1,Chig Okonkwo,TE,1.2,TRUE
+13,3,JLstorm1,Jordan Mason,RB,13,FALSE
+13,3,JLstorm1,Bryce Young,QB,22.2,TRUE
+13,3,JLstorm1,Tucker Kraft,TE,3.7,FALSE
+13,3,JLstorm1,MIN D/ST,DEF,7,TRUE
+13,1,Rowdy17,Sam LaPorta,TE,3.3,TRUE
+13,1,Rowdy17,Caleb Williams,QB,24.16,TRUE
+13,1,Rowdy17,Bucky Irving,RB,21.05,TRUE
+13,1,Rowdy17,Blake Corum,RB,14,TRUE
+13,1,Rowdy17,Malachi Fields,WR,3.4,FALSE
+13,1,Rowdy17,KC Concepcion Jr.,WR,15.4,FALSE
+13,1,Rowdy17,Ka'imi Fairbairn,K,4.7,TRUE
+13,1,Rowdy17,James Conner,RB,0,FALSE
+13,1,Rowdy17,Saquon Barkley,RB,26.05,FALSE
+13,1,Rowdy17,Tee Higgins,WR,0,FALSE
+13,1,Rowdy17,Trevor Lawrence,QB,12.06,TRUE
+13,1,Rowdy17,Nico Collins,WR,2.5,TRUE
+13,1,Rowdy17,Javonte Williams,RB,5.6,TRUE
+13,1,Rowdy17,Chris Olave,WR,1.9,TRUE
+13,1,Rowdy17,Parker Washington,WR,0,FALSE
+13,1,Rowdy17,C.J. Stroud,QB,12.82,FALSE
+13,1,Rowdy17,HOU D/ST,DEF,6.5,TRUE
+13,1,dm98,Jayden Daniels,QB,0.4,TRUE
+13,1,dm98,Cam Skattebo,RB,0,FALSE
+13,1,dm98,Matthew Golden,WR,22.6,TRUE
+13,1,dm98,Harold Fannin Jr.,TE,8.1,FALSE
+13,1,dm98,Emeka Egbuka,WR,10.7,FALSE
+13,1,dm98,Shedeur Sanders,QB,26.86,FALSE
+13,1,dm98,Carnell Tate,WR,28.7,TRUE
+13,1,dm98,Jeremiyah Love,RB,0,FALSE
+13,1,dm98,Dak Prescott,QB,8.82,TRUE
+13,1,dm98,George Kittle,TE,12.8,TRUE
+13,1,dm98,Chase McLaughlin,K,11.7,TRUE
+13,1,dm98,CeeDee Lamb,WR,18.9,TRUE
+13,1,dm98,Tyler Allgeier,RB,28.3,TRUE
+13,1,dm98,James Cook III,RB,14.55,TRUE
+13,1,dm98,Tank Dell,WR,5.5,FALSE
+13,1,dm98,DEN D/ST,DEF,10,TRUE
+13,5,LeJohnBrains,Brandon Aubrey,K,4,TRUE
+13,5,LeJohnBrains,AJ Barner,TE,16.6,FALSE
+13,5,LeJohnBrains,Adonai Mitchell,WR,0,FALSE
+13,5,LeJohnBrains,Woody Marks,RB,8.9,FALSE
+13,5,LeJohnBrains,Colston Loveland,TE,0,FALSE
+13,5,LeJohnBrains,TreVeyon Henderson,RB,0,FALSE
+13,5,LeJohnBrains,Denzel Boston,WR,2.9,FALSE
+13,5,LeJohnBrains,Mike Evans,WR,9.4,TRUE
+13,5,LeJohnBrains,Samaje Perine,RB,5.7,TRUE
+13,5,LeJohnBrains,Baker Mayfield,QB,21.86,TRUE
+13,5,LeJohnBrains,DJ Moore,WR,4.5,TRUE
+13,5,LeJohnBrains,T.J. Hockenson,TE,9.8,TRUE
+13,5,LeJohnBrains,Drew Lock,QB,0,FALSE
+13,5,LeJohnBrains,Joe Burrow,QB,10.24,TRUE
+13,5,LeJohnBrains,DeVonta Smith,WR,15,TRUE
+13,5,LeJohnBrains,Bijan Robinson,RB,12.95,TRUE
+13,5,LeJohnBrains,BUF D/ST,DEF,9.5,TRUE
+13,3,Wenzo3030,Drake Maye,QB,0,FALSE
+13,3,Wenzo3030,J.J. McCarthy,QB,16.02,FALSE
+13,3,Wenzo3030,Tyler Warren,TE,0,FALSE
+13,3,Wenzo3030,Cam Ward,QB,28.1,TRUE
+13,3,Wenzo3030,Drew Stevens,K,11.1,TRUE
+13,3,Wenzo3030,Davante Adams,WR,0,FALSE
+13,3,Wenzo3030,Chris Godwin Jr.,WR,2.4,FALSE
+13,3,Wenzo3030,Josh Allen,QB,27.43,TRUE
+13,3,Wenzo3030,Dalton Schultz,TE,0.5,TRUE
+13,3,Wenzo3030,DK Metcalf,WR,8.9,TRUE
+13,3,Wenzo3030,Matt Gay,K,0,FALSE
+13,3,Wenzo3030,Chuba Hubbard,RB,13.45,TRUE
+13,3,Wenzo3030,Drake London,WR,19.8,TRUE
+13,3,Wenzo3030,Kyren Williams,RB,1.5,TRUE
+13,3,Wenzo3030,Kenneth Walker III,RB,20.25,TRUE
+13,3,Wenzo3030,Zay Flowers,WR,0,FALSE
+13,3,Wenzo3030,SF D/ST,DEF,8,TRUE
+13,2,Elasticschnit,Dalton Kincaid,TE,11.1,TRUE
+13,2,Elasticschnit,Bo Nix,QB,26.17,FALSE
+13,2,Elasticschnit,Ladd McConkey,WR,17.2,TRUE
+13,2,Elasticschnit,Jalen Coker,WR,2,TRUE
+13,2,Elasticschnit,Kirk Cousins,QB,25.93,TRUE
+13,2,Elasticschnit,Ashton Jeanty,RB,0,TRUE
+13,2,Elasticschnit,Jordyn Tyson,WR,5.8,TRUE
+13,2,Elasticschnit,Jason Myers,K,13.8,TRUE
+13,2,Elasticschnit,Patrick Mahomes,QB,13.95,TRUE
+13,2,Elasticschnit,Josh Jacobs,RB,9.2,FALSE
+13,2,Elasticschnit,David Montgomery,RB,5.65,FALSE
+13,2,Elasticschnit,Terry McLaurin,WR,0,FALSE
+13,2,Elasticschnit,Khalil Shakir,WR,16,FALSE
+13,2,Elasticschnit,Brian Robinson Jr.,RB,0,FALSE
+13,2,Elasticschnit,Jaylen Warren,RB,11.2,TRUE
+13,2,Elasticschnit,Puka Nacua,WR,0,FALSE
+13,2,Elasticschnit,SEA D/ST,DEF,11.5,TRUE
