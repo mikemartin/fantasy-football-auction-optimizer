@@ -22,12 +22,12 @@ week,matchup_id,manager,player,pos,points,started
 14,5,DrBongstrong,Matthew Stafford,QB,5.04,TRUE
 14,5,DrBongstrong,Justice Hill,RB,12.4,FALSE
 14,5,DrBongstrong,Justin Jefferson,WR,13.3,TRUE
-14,5,DrBongstrong,Tyler Bass,K,0,TRUE
+14,5,DrBongstrong,Tyler Bass,K,4,TRUE
 14,5,DrBongstrong,Travis Etienne Jr.,RB,14.9,TRUE
 14,5,DrBongstrong,Amon-Ra St. Brown,WR,22.2,TRUE
 14,5,DrBongstrong,Kyle Pitts Sr.,TE,2.8,FALSE
 14,5,DrBongstrong,Isaiah Likely,TE,13.6,TRUE
-14,5,DrBongstrong,Christian Watson,WR,0,FALSE
+14,5,DrBongstrong,Christian Watson,WR,13.8,FALSE
 14,5,DrBongstrong,Isiah Pacheco,RB,10.2,FALSE
 14,5,DrBongstrong,Anthony Richardson Sr.,QB,34,TRUE
 14,5,DrBongstrong,Josh Downs,WR,1.7,TRUE
@@ -43,7 +43,7 @@ week,matchup_id,manager,player,pos,points,started
 14,5,themikemartin,Tony Pollard,RB,24.8,TRUE
 14,5,themikemartin,Devin Singletary,RB,2.05,FALSE
 14,5,themikemartin,D'Andre Swift,RB,0,FALSE
-14,5,themikemartin,Jordan Love,QB,0,TRUE
+14,5,themikemartin,Jordan Love,QB,32.28,TRUE
 14,5,themikemartin,Jonathan Taylor,RB,25,TRUE
 14,5,themikemartin,Romeo Doubs,WR,9.4,FALSE
 14,5,themikemartin,Jameson Williams,WR,28.5,TRUE
@@ -83,7 +83,7 @@ week,matchup_id,manager,player,pos,points,started
 14,4,JLstorm1,Chig Okonkwo,TE,1.2,FALSE
 14,4,JLstorm1,Jordan Mason,RB,10.75,FALSE
 14,4,JLstorm1,Bryce Young,QB,32.18,TRUE
-14,4,JLstorm1,Tucker Kraft,TE,0,TRUE
+14,4,JLstorm1,Tucker Kraft,TE,7.7,TRUE
 14,4,JLstorm1,MIN D/ST,DEF,11,TRUE
 14,1,Rowdy17,Sam LaPorta,TE,3.8,TRUE
 14,1,Rowdy17,Caleb Williams,QB,20.38,TRUE
@@ -107,7 +107,7 @@ week,matchup_id,manager,player,pos,points,started
 14,2,dm98,Cam Skattebo,RB,8.2,FALSE
 14,2,dm98,RJ Harvey,RB,13.85,TRUE
 14,2,dm98,Pat Bryant,WR,16.9,FALSE
-14,2,dm98,Matthew Golden,WR,0,TRUE
+14,2,dm98,Matthew Golden,WR,22.4,TRUE
 14,2,dm98,Harold Fannin Jr.,TE,14.5,TRUE
 14,2,dm98,Emeka Egbuka,WR,6.9,FALSE
 14,2,dm98,Shedeur Sanders,QB,18.2,TRUE
@@ -118,7 +118,7 @@ week,matchup_id,manager,player,pos,points,started
 14,2,dm98,Chase McLaughlin,K,3,TRUE
 14,2,dm98,CeeDee Lamb,WR,0,FALSE
 14,2,dm98,Tyler Allgeier,RB,0,FALSE
-14,2,dm98,James Cook III,RB,0,TRUE
+14,2,dm98,James Cook III,RB,26.7,TRUE
 14,2,dm98,DEN D/ST,DEF,5,TRUE
 14,4,LeJohnBrains,AJ Barner,TE,2,FALSE
 14,4,LeJohnBrains,Adonai Mitchell,WR,6.1,FALSE
@@ -130,13 +130,13 @@ week,matchup_id,manager,player,pos,points,started
 14,4,LeJohnBrains,Mike Evans,WR,2.8,TRUE
 14,4,LeJohnBrains,Samaje Perine,RB,2.85,FALSE
 14,4,LeJohnBrains,Baker Mayfield,QB,32.24,TRUE
-14,4,LeJohnBrains,DJ Moore,WR,0,TRUE
+14,4,LeJohnBrains,DJ Moore,WR,19,TRUE
 14,4,LeJohnBrains,T.J. Hockenson,TE,5.8,TRUE
 14,4,LeJohnBrains,Drew Lock,QB,0,FALSE
 14,4,LeJohnBrains,Joe Burrow,QB,14.68,TRUE
 14,4,LeJohnBrains,DeVonta Smith,WR,0,TRUE
 14,4,LeJohnBrains,Bijan Robinson,RB,12.15,TRUE
-14,4,LeJohnBrains,BUF D/ST,DEF,0,TRUE
+14,4,LeJohnBrains,BUF D/ST,DEF,-1,TRUE
 14,2,Wenzo3030,Drake Maye,QB,0,FALSE
 14,2,Wenzo3030,J.J. McCarthy,QB,13.89,FALSE
 14,2,Wenzo3030,Dylan Sampson,RB,12.1,TRUE
@@ -145,7 +145,7 @@ week,matchup_id,manager,player,pos,points,started
 14,2,Wenzo3030,Drew Stevens,K,10.5,FALSE
 14,2,Wenzo3030,Davante Adams,WR,0,FALSE
 14,2,Wenzo3030,Chris Godwin Jr.,WR,0,FALSE
-14,2,Wenzo3030,Josh Allen,QB,0,TRUE
+14,2,Wenzo3030,Josh Allen,QB,40.64,TRUE
 14,2,Wenzo3030,DK Metcalf,WR,0,FALSE
 14,2,Wenzo3030,Matt Gay,K,16.3,TRUE
 14,2,Wenzo3030,Chuba Hubbard,RB,46,TRUE
@@ -154,7 +154,7 @@ week,matchup_id,manager,player,pos,points,started
 14,2,Wenzo3030,Kenneth Walker III,RB,11.5,TRUE
 14,2,Wenzo3030,Zay Flowers,WR,15.8,TRUE
 14,2,Wenzo3030,SF D/ST,DEF,10.5,TRUE
-14,1,Elasticschnit,Dalton Kincaid,TE,0,TRUE
+14,1,Elasticschnit,Dalton Kincaid,TE,5.8,TRUE
 14,1,Elasticschnit,Bo Nix,QB,19.66,FALSE
 14,1,Elasticschnit,Ladd McConkey,WR,13,TRUE
 14,1,Elasticschnit,Jalen Coker,WR,13,TRUE
@@ -163,10 +163,10 @@ week,matchup_id,manager,player,pos,points,started
 14,1,Elasticschnit,Jordyn Tyson,WR,9.6,TRUE
 14,1,Elasticschnit,Jason Myers,K,8,TRUE
 14,1,Elasticschnit,Patrick Mahomes,QB,17.42,TRUE
-14,1,Elasticschnit,Josh Jacobs,RB,0,FALSE
+14,1,Elasticschnit,Josh Jacobs,RB,19.85,FALSE
 14,1,Elasticschnit,David Montgomery,RB,0,FALSE
 14,1,Elasticschnit,Terry McLaurin,WR,0,FALSE
-14,1,Elasticschnit,Khalil Shakir,WR,0,FALSE
+14,1,Elasticschnit,Khalil Shakir,WR,15.3,FALSE
 14,1,Elasticschnit,Brian Robinson Jr.,RB,0,FALSE
 14,1,Elasticschnit,Jaylen Warren,RB,0,TRUE
 14,1,Elasticschnit,Puka Nacua,WR,0,FALSE
